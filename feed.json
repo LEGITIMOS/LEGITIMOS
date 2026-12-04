@@ -1,6 +1,176 @@
 {
- "generatedAt": "2026-12-03T02:25:38.062Z",
+ "generatedAt": "2026-12-04T22:32:49.812Z",
  "items": [
+  {
+   "id": "1b212cc90161",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.78rc883",
+   "summary": "Bump release version to 0.9.78rc883",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc883",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-04T21:38:51.000Z"
+  },
+  {
+   "id": "cec978d14990",
+   "sourceId": "gh-omniroute",
+   "sourceName": "OmniRoute",
+   "title": "OmniRoute · Radar catalog export (rolling)",
+   "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
+   "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+   "date": "2026-12-04T21:23:00.000Z"
+  },
+  {
+   "id": "8cfeddc0a258",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.78rc882",
+   "summary": "Bump release version to 0.9.78rc882",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc882",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-04T20:49:14.000Z"
+  },
+  {
+   "id": "f2dfdcea425a",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.78rc881",
+   "summary": "Bump release version to 0.9.78rc881",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc881",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-04T20:33:42.000Z"
+  },
+  {
+   "id": "96b5efb315c2",
+   "sourceId": "gh-gallerydl",
+   "sourceName": "Gallery-DL",
+   "title": "Gallery-DL · v1.32.22",
+   "summary": "Active development has moved to Codeberg (see [Announcement] Moving to Codeberg for details) https://codeberg.org/mikf/gallery-dl/releases/tag/v1.32.22 Extractors Additions [porngifpic] add support ( cb#687 pr#688 ) [cgcosplay] add initial…",
+   "url": "https://github.com/mikf/gallery-dl/releases/tag/v1.32.22",
+   "image": "https://avatars.githubusercontent.com/u/5375314?s=60&v=4",
+   "date": "2026-12-04T17:49:27.000Z"
+  },
+  {
+   "id": "9d2088865661",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "Expanding AI access for California’s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-04T16:00:00.000Z"
+  },
+  {
+   "id": "98d96d9d65d4",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector",
+   "summary": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents",
+   "url": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mhcsndu8j7r-ENS-High-certified_cover_v2--1-.webp",
+   "date": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "id": "6f26e138129f",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+   "summary": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+   "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sffqyrov83-ElevenAgents-contact-center-integrations.webp",
+   "date": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "id": "2c2422776931",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "The agentic contact center",
+   "summary": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
+   "url": "https://elevenlabs.io/blog/agentic-contact-center-report",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/m32ws1v43k-16x9-agentic-contact-center-report.webp",
+   "date": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "id": "36a4d8d3008e",
+   "sourceId": "openculture",
+   "sourceName": "Open Culture",
+   "title": "The Strange World of Soviet Animated Propaganda Films: When Cartoons Became Tools of Communist Propaganda",
+   "summary": "If you’re an American of a certain age, you remember when the Soviet Union was the enemy. Those memories will be all the more vivid if you’re young enough not to have been an adult during the Cold War. By the nineteen-eighties, the notion…",
+   "url": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
+   "image": "https://i.ytimg.com/vi/NIXrIH9i-qQ/maxresdefault.jpg",
+   "date": "2026-12-04T09:00:34.000Z"
+  },
+  {
+   "id": "e4f354d37063",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · v1.14.0.dev47",
+   "summary": "Langflow nightly v1.14.0.dev47",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev47",
+   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
+   "date": "2026-12-04T00:35:00.000Z"
+  },
+  {
+   "id": "3b86044899a2",
+   "sourceId": "gh-booktoskill",
+   "sourceName": "Book to Skill",
+   "title": "Book to Skill · v2.1.0",
+   "summary": "Added Add PD-04 offline runner with dry-run, budget gate and fixture adapter ( #372 ) Split Steps 7-11 into a lazily-loaded GENERATION.md Add EVAL-001 dev dataset, calibration and holdout manifest ( #374 ) Ground generated skills in the so…",
+   "url": "https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0",
+   "image": "https://avatars.githubusercontent.com/u/23645449?s=60&v=4",
+   "date": "2026-12-03T23:39:49.000Z"
+  },
+  {
+   "id": "cf4c73d79350",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-03T14:00:00.000Z"
+  },
+  {
+   "id": "b5d63f4d8ee1",
+   "sourceId": "did",
+   "sourceName": "D-ID",
+   "title": "10 Best AI Video Platforms for Customer Education in 2027",
+   "summary": "Create AI videos with interactive avatars. Get started for FREE → Customer education teams use video for three jobs: getting new customers to first value, answering how-to and troubleshooting questions in the help center, and teaching stru…",
+   "url": "https://www.d-id.com/blog/10-best-ai-video-platforms-customer-education-2027/",
+   "image": "",
+   "date": "2026-12-03T12:15:02.000Z"
+  },
+  {
+   "id": "ec02305e0a9f",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "How we measure alignment",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-03T12:00:00.000Z"
+  },
+  {
+   "id": "6ca688abca6a",
+   "sourceId": "openculture",
+   "sourceName": "Open Culture",
+   "title": "Was Atlantis Real? Plato’s Lost Civilization and the Search for Its Ruins",
+   "summary": "Plato’s Allegory of the Cave doesn’t usually require much explanation. Most people, even the more perceptive sort of children, grasp right away its broader implications about knowledge, entertainment, and the control of perception. Even th…",
+   "url": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
+   "image": "https://i.ytimg.com/vi/eAbS1zCbqMA/maxresdefault.jpg",
+   "date": "2026-12-03T10:01:45.000Z"
+  },
+  {
+   "id": "4bbfe40764ae",
+   "sourceId": "openculture",
+   "sourceName": "Open Culture",
+   "title": "The Revolution Has Been Digitized: View 2,400 Radical Political Posters Online",
+   "summary": "I recently heard someone say his college-bound nephew asked him, “What’s a union?” Whether you love unions, loathe them, or remain indifferent, the fact that an ostensibly educated young person might have such a significant gap in their kn…",
+   "url": "https://www.openculture.com/2026/12/view-2400-radical-political-posters-online.html",
+   "image": "https://cdn8.openculture.com/wp-content/uploads/2015/07/labadiecollectionposter07.jpg",
+   "date": "2026-12-03T09:00:22.000Z"
+  },
   {
    "id": "b2ffa87cfd8a",
    "sourceId": "gh-langflow",
@@ -9,7 +179,7 @@
    "summary": "Langflow nightly v1.14.0.dev46",
    "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev46",
    "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-03T00:32:45.000Z"
+   "date": "2026-12-03T05:10:27.000Z"
   },
   {
    "id": "bcefc3b393a4",
@@ -30,36 +200,6 @@
    "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
    "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
    "date": "2026-12-02T20:48:34.000Z"
-  },
-  {
-   "id": "f2921a416040",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "The demand for frontier intelligence",
-   "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-02T20:00:00.000Z"
-  },
-  {
-   "id": "94e1925493f4",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-   "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-   "url": "https://openai.com/business/customer-stories/leave-a-nest",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-02T20:00:00.000Z"
-  },
-  {
-   "id": "cec978d14990",
-   "sourceId": "gh-omniroute",
-   "sourceName": "OmniRoute",
-   "title": "OmniRoute · Radar catalog export (rolling)",
-   "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
-   "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
-   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-   "date": "2026-12-02T16:34:22.000Z"
   },
   {
    "id": "ce23faaee594",
@@ -92,86 +232,6 @@
    "date": "2026-12-02T14:40:52.000Z"
   },
   {
-   "id": "b339c3f769a9",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "What is a grapheme? Definition, examples, and how they work",
-   "summary": "Learn what is a grapheme, with examples of digraphs and trigraphs, the grapheme vs phoneme difference, and how text to speech uses them.",
-   "url": "https://elevenlabs.io/blog/what-is-a-grapheme",
-   "image": "https://elevenlabs.io/cover.png",
-   "date": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "9ad1938fb76a",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "Making AI fluent in Cretan",
-   "summary": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
-   "url": "https://elevenlabs.io/blog/cretan-language",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8hs1jc4lq2l-mandolin_canyon_16x9.webp",
-   "date": "2026-12-02T12:00:00.000Z"
-  },
-  {
-   "id": "56b4867771b7",
-   "sourceId": "openculture",
-   "sourceName": "Open Culture",
-   "title": "You Can’t See Everything: A Video Essay on Nathan Fielder’s Elizabeth Holmes Documentary and the Limits of Knowing Other People",
-   "summary": "In addition to making more than $100 million at the box office, You Can See Everything is the most talked-about documentary film in years, and maybe even decades. That surely owes something to its choice of subject: Elizabeth Holmes, the f…",
-   "url": "https://www.openculture.com/2026/12/you-cant-see-everything.html",
-   "image": "https://i.ytimg.com/vi/0yHz9pnYRmw/maxresdefault.jpg",
-   "date": "2026-12-02T10:00:37.000Z"
-  },
-  {
-   "id": "6561b9d80820",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.78rc796",
-   "summary": "Bump release version to 0.9.78rc796",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc796",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-02T09:08:20.000Z"
-  },
-  {
-   "id": "a7a2189d7c67",
-   "sourceId": "openculture",
-   "sourceName": "Open Culture",
-   "title": "Father Writes a Brilliant Letter About Censorship After Son Brings Home Permission Slip to Read Fahrenheit 451",
-   "summary": "How does censorship come about in advanced, ostensibly democratic societies? In some cases, through institutions colluding in ways that go unnoticed by the general public. As Noam Chomsky argued for decades, state agencies often collude wi…",
-   "url": "https://www.openculture.com/2026/12/father-letter-censorship-fahrenheit-451-permission-slip.html",
-   "image": "https://cdn8.openculture.com/2026/12/01234308/bradbury-censorship-letter.png",
-   "date": "2026-12-02T09:01:02.000Z"
-  },
-  {
-   "id": "b28e610a410d",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.78rc795",
-   "summary": "Bump release version to 0.9.78rc795",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc795",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-02T08:55:01.000Z"
-  },
-  {
-   "id": "f907aad99070",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.78rc794",
-   "summary": "Bump release version to 0.9.78rc794",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc794",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-02T08:18:03.000Z"
-  },
-  {
-   "id": "a7ba952ed867",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-02T01:05:00.000Z"
-  },
-  {
    "id": "0aabea68a20f",
    "sourceId": "gh-openseo",
    "sourceName": "OpenSEO",
@@ -182,16 +242,6 @@
    "date": "2026-12-01T20:44:02.000Z"
   },
   {
-   "id": "d87993f1b077",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.14.0",
-   "summary": "fix(sdk): release SDK 0.5 for Python 3.15",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0",
-   "image": "https://avatars.githubusercontent.com/u/700235?s=60&v=4",
-   "date": "2026-12-01T19:45:09.000Z"
-  },
-  {
    "id": "856da5603b0c",
    "sourceId": "wayback",
    "sourceName": "Wayback Machine",
@@ -200,26 +250,6 @@
    "url": "https://blog.archive.org/2026/12/01/democracys-library-october-stage/",
    "image": "https://blog.archive.org/wp-content/uploads/2026/11/2026-10-21-Internet-Archive-Democracys-Library_0223-1024x683.jpg",
    "date": "2026-12-01T16:00:00.000Z"
-  },
-  {
-   "id": "6bc0878f705e",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "What is a knowledge base?",
-   "summary": "Learn what is a knowledge base, the types (internal, external, AI-powered), examples, and how ElevenAgents uses knowledge bases with RAG to provide context",
-   "url": "https://elevenlabs.io/blog/what-is-a-knowledge-base",
-   "image": "https://elevenlabs.io/cover.png",
-   "date": "2026-12-01T12:00:00.000Z"
-  },
-  {
-   "id": "9fcfaf9dbfd0",
-   "sourceId": "openculture",
-   "sourceName": "Open Culture",
-   "title": "Humans Have Existed for 300,000 Years. So Why Did Civilization Emerge Only 12,000 Years Ago?",
-   "summary": "You may have heard of something called Dunbar’s number , which estimates how many relationships a human being can simultaneously maintain at 150. Its namesake, anthropologist Robin Dunbar, sometimes frames it as “the number of people you w…",
-   "url": "https://www.openculture.com/2026/12/why-did-civilization-emerge-only-12000-years-ago.html",
-   "image": "https://i.ytimg.com/vi/FxrCigeDQKw/maxresdefault.jpg",
-   "date": "2026-12-01T10:00:33.000Z"
   },
   {
    "id": "6b7377a578ec",
@@ -410,16 +440,6 @@
    "url": "https://suno.com/blog/tiktok-music-library",
    "image": "https://cdn.sanity.io/images/cl7b1q1i/production/3edd1aa21a903c05ee88ec4769cf43b82e6011ed-6720x4480.jpg?rect=0,476,6720,3528&w=1200&h=630&fit=crop&auto=format",
    "date": "2026-11-24T13:13:00.000Z"
-  },
-  {
-   "id": "dbf40e43904b",
-   "sourceId": "did",
-   "sourceName": "D-ID",
-   "title": "6 Best AI Avatar Platforms for Enterprise Training",
-   "summary": "Create AI videos with interactive avatars. Get started for FREE → Choosing an AI avatar training platform starts with what the learner does after the avatar speaks. If they only watch, you need prerecorded presenter video that is quick to…",
-   "url": "https://www.d-id.com/blog/6-best-ai-avatar-platforms-enterprise-training/",
-   "image": "",
-   "date": "2026-11-24T07:59:20.000Z"
   },
   {
    "id": "cde5658629ce",
@@ -732,16 +752,6 @@
    "date": "2026-11-01T22:16:50.000Z"
   },
   {
-   "id": "14084c4d46f1",
-   "sourceId": "gh-gallerydl",
-   "sourceName": "Gallery-DL",
-   "title": "Gallery-DL · v1.32.19",
-   "summary": "Active development has moved to Codeberg (see [Announcement] Moving to Codeberg for details) https://codeberg.org/mikf/gallery-dl/releases/tag/v1.32.19 Extractors Additions [febri] add support ( cb#554 ) [instagram] add reposts extractor […",
-   "url": "https://github.com/mikf/gallery-dl/releases/tag/v1.32.19",
-   "image": "https://avatars.githubusercontent.com/u/5375314?s=60&v=4",
-   "date": "2026-10-31T11:35:41.000Z"
-  },
-  {
    "id": "6cb72fb1af7e",
    "sourceId": "gh-maxun",
    "sourceName": "Maxun",
@@ -852,16 +862,6 @@
    "date": "2026-09-12T02:39:04.000Z"
   },
   {
-   "id": "1a1d85f01323",
-   "sourceId": "gh-booktoskill",
-   "sourceName": "Book to Skill",
-   "title": "Book to Skill · v1.4.0",
-   "summary": "Extraction reliability release: six fixes for silent content loss or silent wrong answers, plus the first changelog generated from commit messages. Highlights Scanned PDFs fail fast. An image-only PDF used to run the whole extraction chain…",
-   "url": "https://github.com/virgiliojr94/book-to-skill/releases/tag/v1.4.0",
-   "image": "https://avatars.githubusercontent.com/u/23645449?s=60&v=4",
-   "date": "2026-08-10T19:06:32.000Z"
-  },
-  {
    "id": "5d3f3e74d6ec",
    "sourceId": "gh-noaislop",
    "sourceName": "No AI Slop",
@@ -925,7 +925,7 @@
  "report": {
   "chatgpt": {
    "feed": "https://openai.com/news/rss.xml",
-   "itens": 1440
+   "itens": 1445
   },
   "comprecripto": {
    "aviso": "sem feed"
@@ -940,92 +940,95 @@
    "feed": "https://temp-mail.org/blog/feed",
    "itens": 15
   },
+  "delphi": {
+   "aviso": "sem feed"
+  },
   "tec": {
    "aviso": "sem feed"
   },
   "123apps": {
    "aviso": "sem feed"
   },
-  "delphi": {
+  "arena": {
    "aviso": "sem feed"
   },
   "escolavirtual": {
    "aviso": "sem feed"
   },
-  "neapay": {
-   "aviso": "sem feed"
-  },
-  "arena": {
-   "aviso": "sem feed"
-  },
   "alternativeto": {
    "aviso": "sem feed"
   },
-  "gutenberg": {
+  "neapay": {
    "aviso": "sem feed"
   },
-  "poe": {
+  "gutenberg": {
    "aviso": "sem feed"
   },
   "openculture": {
    "feed": "https://www.openculture.com/feed",
    "itens": 15
   },
-  "wolframalpha": {
-   "aviso": "sem feed"
-  },
   "justwatch": {
    "aviso": "sem feed"
   },
-  "squoosh": {
+  "wolframalpha": {
    "aviso": "sem feed"
   },
-  "pdf24": {
-   "aviso": "sem feed"
-  },
-  "cleanup": {
-   "aviso": "sem feed"
-  },
-  "photopea": {
+  "poe": {
    "aviso": "sem feed"
   },
   "wayback": {
    "feed": "https://blog.archive.org/feed/",
    "itens": 10
   },
+  "pdf24": {
+   "aviso": "sem feed"
+  },
+  "photopea": {
+   "aviso": "sem feed"
+  },
+  "squoosh": {
+   "aviso": "sem feed"
+  },
+  "cleanup": {
+   "aviso": "sem feed"
+  },
   "shots": {
+   "aviso": "sem feed"
+  },
+  "smartmockups": {
+   "aviso": "sem feed"
+  },
+  "carbon": {
    "aviso": "sem feed"
   },
   "hibp": {
    "feed": "https://www.troyhunt.com/rss/",
    "itens": 15
   },
-  "smartmockups": {
+  "earthtimelapse": {
    "aviso": "sem feed"
   },
   "removebg": {
-   "aviso": "sem feed"
-  },
-  "carbon": {
    "aviso": "sem feed"
   },
   "photoroom": {
    "feed": "https://www.photoroom.com/feed/inside-photoroom",
    "itens": 109
   },
-  "earthtimelapse": {
+  "unscreen": {
    "aviso": "sem feed"
   },
   "speedtest": {
+   "aviso": "sem feed"
+  },
+  "clipdrop": {
    "aviso": "sem feed"
   },
   "magnific": {
    "aviso": "sem feed"
   },
   "krea": {
-   "aviso": "sem feed"
-  },
-  "clipdrop": {
    "aviso": "sem feed"
   },
   "pairdrop": {
@@ -1038,19 +1041,16 @@
    "feed": "https://uizard.io/blog/feed",
    "itens": 15
   },
-  "rayso": {
-   "aviso": "sem feed"
-  },
   "registrobr": {
    "aviso": "sem feed"
   },
-  "unscreen": {
+  "rayso": {
    "aviso": "sem feed"
   },
   "perplexity": {
    "aviso": "sem feed"
   },
-  "replit": {
+  "huggingface": {
    "aviso": "sem feed"
   },
   "unshortenit": {
@@ -1059,7 +1059,7 @@
   "claude": {
    "aviso": "sem feed"
   },
-  "huggingface": {
+  "replit": {
    "aviso": "sem feed"
   },
   "bolt": {
@@ -1075,15 +1075,15 @@
    "feed": "https://elevenlabs.io/blog/rss.xml",
    "itens": 50
   },
-  "otter": {
-   "aviso": "sem feed"
-  },
   "opusclip": {
    "aviso": "sem feed"
   },
   "suno": {
    "feed": "https://suno.com/blog/rss.xml",
    "itens": 50
+  },
+  "otter": {
+   "aviso": "sem feed"
   },
   "gamma": {
    "aviso": "sem feed"
@@ -1094,18 +1094,22 @@
   "gh-cobalt": {
    "aviso": "sem feed"
   },
-  "kling": {
-   "aviso": "sem feed"
-  },
   "gh-gallerydl": {
    "feed": "https://github.com/mikf/gallery-dl/releases.atom",
    "itens": 10
   },
-  "gh-searxng": {
+  "jasper": {
    "aviso": "sem feed"
   },
   "notionai": {
    "aviso": "sem feed"
+  },
+  "gh-searxng": {
+   "aviso": "sem feed"
+  },
+  "gh-reactiveresume": {
+   "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
+   "itens": 10
   },
   "gh-libretranslate": {
    "feed": "https://github.com/LibreTranslate/LibreTranslate/releases.atom",
@@ -1113,10 +1117,6 @@
   },
   "gh-vaultwarden": {
    "feed": "https://github.com/dani-garcia/vaultwarden/releases.atom",
-   "itens": 10
-  },
-  "gh-reactiveresume": {
-   "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
    "itens": 10
   },
   "gh-archivebox": {
@@ -1131,16 +1131,13 @@
    "feed": "https://github.com/Suwayomi/Suwayomi-Server/releases.atom",
    "itens": 10
   },
-  "did": {
-   "feed": "https://www.d-id.com/blog/feed",
-   "itens": 9
-  },
-  "jasper": {
-   "aviso": "sem feed"
-  },
   "gh-changedetection": {
    "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
    "itens": 10
+  },
+  "did": {
+   "feed": "https://www.d-id.com/blog/feed",
+   "itens": 9
   },
   "gh-langflow": {
    "feed": "https://github.com/langflow-ai/langflow/releases.atom",
@@ -1152,11 +1149,7 @@
   },
   "gh-booktoskill": {
    "feed": "https://github.com/virgiliojr94/book-to-skill/releases.atom",
-   "itens": 7
-  },
-  "gh-opennotebook": {
-   "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
-   "itens": 10
+   "itens": 8
   },
   "gh-openwebui": {
    "feed": "https://github.com/open-webui/open-webui/releases.atom",
@@ -1166,16 +1159,23 @@
    "feed": "https://github.com/browser-use/browser-use/releases.atom",
    "itens": 10
   },
+  "gh-opennotebook": {
+   "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
+   "itens": 10
+  },
   "gh-crawl4ai": {
    "feed": "https://github.com/unclecode/crawl4ai/releases.atom",
    "itens": 10
   },
-  "gh-claudejobsearch": {
+  "kling": {
    "aviso": "sem feed"
   },
   "gh-maxun": {
    "feed": "https://github.com/getmaxun/maxun/releases.atom",
    "itens": 10
+  },
+  "gh-claudejobsearch": {
+   "aviso": "sem feed"
   },
   "gh-openseo": {
    "feed": "https://github.com/every-app/open-seo/releases.atom",
@@ -1189,24 +1189,24 @@
    "feed": "https://github.com/petergyang/no-ai-slop/releases.atom",
    "itens": 7
   },
-  "gh-stirlingpdf": {
-   "feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom",
+  "gh-dify": {
+   "feed": "https://github.com/langgenius/dify/releases.atom",
    "itens": 10
   },
-  "gh-strix": {
-   "feed": "https://github.com/usestrix/strix/releases.atom",
+  "gh-stirlingpdf": {
+   "feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom",
    "itens": 10
   },
   "gh-openhands": {
    "feed": "https://github.com/OpenHands/OpenHands/releases.atom",
    "itens": 10
   },
-  "gh-dify": {
-   "feed": "https://github.com/langgenius/dify/releases.atom",
-   "itens": 10
-  },
   "gh-omniroute": {
    "feed": "https://github.com/diegosouzapw/OmniRoute/releases.atom",
+   "itens": 10
+  },
+  "gh-strix": {
+   "feed": "https://github.com/usestrix/strix/releases.atom",
    "itens": 10
   },
   "raphael": {
