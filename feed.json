@@ -1,15 +1,35 @@
 {
- "generatedAt": "2026-12-04T22:32:49.812Z",
+ "generatedAt": "2026-12-06T07:40:09.171Z",
  "items": [
   {
-   "id": "1b212cc90161",
+   "id": "2a4cbeae328a",
    "sourceId": "gh-archivebox",
    "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.78rc883",
-   "summary": "Bump release version to 0.9.78rc883",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc883",
+   "title": "ArchiveBox · release-candidate/0.9.78rc901",
+   "summary": "Bump release version to 0.9.78rc901",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc901",
    "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-04T21:38:51.000Z"
+   "date": "2026-12-06T07:28:41.000Z"
+  },
+  {
+   "id": "1b243ac6c936",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.78rc900",
+   "summary": "Bump release version to 0.9.78rc900",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc900",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-06T06:58:44.000Z"
+  },
+  {
+   "id": "e80afc9a5909",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.78rc899",
+   "summary": "Bump release version to 0.9.78rc899",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc899",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-06T06:52:49.000Z"
   },
   {
    "id": "cec978d14990",
@@ -19,27 +39,67 @@
    "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
    "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
    "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-   "date": "2026-12-04T21:23:00.000Z"
+   "date": "2026-12-06T03:27:17.000Z"
   },
   {
-   "id": "8cfeddc0a258",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.78rc882",
-   "summary": "Bump release version to 0.9.78rc882",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc882",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-04T20:49:14.000Z"
+   "id": "432932ea2cfb",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · v1.14.0.dev50",
+   "summary": "Langflow nightly v1.14.0.dev50",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev50",
+   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
+   "date": "2026-12-06T02:58:14.000Z"
   },
   {
-   "id": "f2dfdcea425a",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.78rc881",
-   "summary": "Bump release version to 0.9.78rc881",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc881",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-04T20:33:42.000Z"
+   "id": "8cdf81e595be",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · v1.14.0.dev49",
+   "summary": "Langflow nightly v1.14.0.dev49",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev49",
+   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
+   "date": "2026-12-06T00:26:23.000Z"
+  },
+  {
+   "id": "819f28e69b8a",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-05T09:00:00.000Z"
+  },
+  {
+   "id": "eec59b24a3b4",
+   "sourceId": "gh-openhands",
+   "sourceName": "OpenHands",
+   "title": "OpenHands · v1.49.0",
+   "summary": "1.49.0 (2026-12-03) What's Changed Features feat(automations): select multiple events with searchable provider labels by @ak684 in #19462 Bug Fixes fix(settings): stop combobox chevron from covering clear button by @alaettin10 in #20133 Do…",
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0",
+   "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
+   "date": "2026-12-05T02:22:36.000Z"
+  },
+  {
+   "id": "91d485c487f0",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · v1.14.0.dev48",
+   "summary": "Langflow nightly v1.14.0.dev48",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev48",
+   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
+   "date": "2026-12-05T00:24:44.000Z"
+  },
+  {
+   "id": "84fa6c221046",
+   "sourceId": "gh-openseo",
+   "sourceName": "OpenSEO",
+   "title": "OpenSEO · v0.1.34",
+   "summary": "Rank tracking location switcher and People Also Ask questions in SERP results. What's new Switch and add locations in rank tracking Copy existing keywords to the new location get_serp_results returns People Also Ask questions get_local_ser…",
+   "url": "https://github.com/every-app/open-seo/releases/tag/v0.1.34",
+   "image": "https://avatars.githubusercontent.com/u/51297686?s=60&v=4",
+   "date": "2026-12-05T00:10:44.000Z"
   },
   {
    "id": "96b5efb315c2",
@@ -62,6 +122,16 @@
    "date": "2026-12-04T16:00:00.000Z"
   },
   {
+   "id": "f670e5086c45",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+   "summary": "Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents handle compliance on every call.",
+   "url": "https://elevenlabs.io/blog/ai-in-fintech",
+   "image": "https://elevenlabs.io/cover.png",
+   "date": "2026-12-04T12:00:00.000Z"
+  },
+  {
    "id": "98d96d9d65d4",
    "sourceId": "elevenlabs",
    "sourceName": "ElevenLabs",
@@ -82,16 +152,6 @@
    "date": "2026-12-04T12:00:00.000Z"
   },
   {
-   "id": "2c2422776931",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "The agentic contact center",
-   "summary": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
-   "url": "https://elevenlabs.io/blog/agentic-contact-center-report",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/m32ws1v43k-16x9-agentic-contact-center-report.webp",
-   "date": "2026-12-04T12:00:00.000Z"
-  },
-  {
    "id": "36a4d8d3008e",
    "sourceId": "openculture",
    "sourceName": "Open Culture",
@@ -102,14 +162,14 @@
    "date": "2026-12-04T09:00:34.000Z"
   },
   {
-   "id": "e4f354d37063",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.14.0.dev47",
-   "summary": "Langflow nightly v1.14.0.dev47",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev47",
-   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-04T00:35:00.000Z"
+   "id": "6c7d117aaa8b",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-04T00:00:00.000Z"
   },
   {
    "id": "3b86044899a2",
@@ -122,16 +182,6 @@
    "date": "2026-12-03T23:39:49.000Z"
   },
   {
-   "id": "cf4c73d79350",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-03T14:00:00.000Z"
-  },
-  {
    "id": "b5d63f4d8ee1",
    "sourceId": "did",
    "sourceName": "D-ID",
@@ -140,16 +190,6 @@
    "url": "https://www.d-id.com/blog/10-best-ai-video-platforms-customer-education-2027/",
    "image": "",
    "date": "2026-12-03T12:15:02.000Z"
-  },
-  {
-   "id": "ec02305e0a9f",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "How we measure alignment",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-03T12:00:00.000Z"
   },
   {
    "id": "6ca688abca6a",
@@ -172,16 +212,6 @@
    "date": "2026-12-03T09:00:22.000Z"
   },
   {
-   "id": "b2ffa87cfd8a",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.14.0.dev46",
-   "summary": "Langflow nightly v1.14.0.dev46",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev46",
-   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-03T05:10:27.000Z"
-  },
-  {
    "id": "bcefc3b393a4",
    "sourceId": "gh-omniroute",
    "sourceName": "OmniRoute",
@@ -200,16 +230,6 @@
    "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0",
    "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
    "date": "2026-12-02T20:48:34.000Z"
-  },
-  {
-   "id": "ce23faaee594",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.14.0.dev45",
-   "summary": "Langflow nightly v1.14.0.dev45",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.0.dev45",
-   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-02T16:01:55.000Z"
   },
   {
    "id": "5fbc39438f24",
@@ -382,16 +402,6 @@
    "date": "2026-11-26T11:18:09.000Z"
   },
   {
-   "id": "98679b388aae",
-   "sourceId": "gh-openhands",
-   "sourceName": "OpenHands",
-   "title": "OpenHands · v1.46.0",
-   "summary": "1.46.0 (2026-11-25) What's Changed Features feat(conversation): list and unshare the conversations shared with a team org (OHE-4205) by @hieptl in #19954 feat: add Feedback button and submission flow by @DevinVinson in #19272 feat(automati…",
-   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0",
-   "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
-   "date": "2026-11-25T14:19:07.000Z"
-  },
-  {
    "id": "1a30a51b3fa7",
    "sourceId": "gh-openwebui",
    "sourceName": "Open WebUI",
@@ -550,16 +560,6 @@
    "url": "https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6",
    "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
    "date": "2026-11-20T09:46:52.000Z"
-  },
-  {
-   "id": "7ece3b59af24",
-   "sourceId": "gh-openseo",
-   "sourceName": "OpenSEO",
-   "title": "OpenSEO · v0.1.31",
-   "summary": "Redesigned GSC Insights, moving self-hosted installs to Every App, and local search volume in MCP. What's new Redesigned GSC Insights Click any query or page to see its own trend Move a self-hosted install to Every App from Settings Both i…",
-   "url": "https://github.com/every-app/open-seo/releases/tag/v0.1.31",
-   "image": "https://avatars.githubusercontent.com/u/51297686?s=60&v=4",
-   "date": "2026-11-19T22:28:34.000Z"
   },
   {
    "id": "6de5cd856af2",
@@ -925,7 +925,7 @@
  "report": {
   "chatgpt": {
    "feed": "https://openai.com/news/rss.xml",
-   "itens": 1445
+   "itens": 1447
   },
   "comprecripto": {
    "aviso": "sem feed"
@@ -949,13 +949,13 @@
   "123apps": {
    "aviso": "sem feed"
   },
-  "arena": {
+  "alternativeto": {
    "aviso": "sem feed"
   },
   "escolavirtual": {
    "aviso": "sem feed"
   },
-  "alternativeto": {
+  "poe": {
    "aviso": "sem feed"
   },
   "neapay": {
@@ -968,26 +968,23 @@
    "feed": "https://www.openculture.com/feed",
    "itens": 15
   },
+  "arena": {
+   "aviso": "sem feed"
+  },
   "justwatch": {
    "aviso": "sem feed"
   },
-  "wolframalpha": {
+  "pdf24": {
    "aviso": "sem feed"
   },
-  "poe": {
+  "squoosh": {
    "aviso": "sem feed"
   },
   "wayback": {
    "feed": "https://blog.archive.org/feed/",
    "itens": 10
   },
-  "pdf24": {
-   "aviso": "sem feed"
-  },
-  "photopea": {
-   "aviso": "sem feed"
-  },
-  "squoosh": {
+  "wolframalpha": {
    "aviso": "sem feed"
   },
   "cleanup": {
@@ -996,79 +993,82 @@
   "shots": {
    "aviso": "sem feed"
   },
-  "smartmockups": {
-   "aviso": "sem feed"
-  },
-  "carbon": {
+  "photopea": {
    "aviso": "sem feed"
   },
   "hibp": {
    "feed": "https://www.troyhunt.com/rss/",
    "itens": 15
   },
-  "earthtimelapse": {
+  "smartmockups": {
    "aviso": "sem feed"
   },
   "removebg": {
+   "aviso": "sem feed"
+  },
+  "earthtimelapse": {
    "aviso": "sem feed"
   },
   "photoroom": {
    "feed": "https://www.photoroom.com/feed/inside-photoroom",
    "itens": 109
   },
+  "carbon": {
+   "aviso": "sem feed"
+  },
   "unscreen": {
-   "aviso": "sem feed"
-  },
-  "speedtest": {
-   "aviso": "sem feed"
-  },
-  "clipdrop": {
-   "aviso": "sem feed"
-  },
-  "magnific": {
    "aviso": "sem feed"
   },
   "krea": {
    "aviso": "sem feed"
   },
-  "pairdrop": {
+  "magnific": {
+   "aviso": "sem feed"
+  },
+  "clipdrop": {
+   "aviso": "sem feed"
+  },
+  "speedtest": {
+   "aviso": "sem feed"
+  },
+  "rayso": {
    "aviso": "sem feed"
   },
   "cursor": {
+   "aviso": "sem feed"
+  },
+  "pairdrop": {
+   "aviso": "sem feed"
+  },
+  "registrobr": {
    "aviso": "sem feed"
   },
   "uizard": {
    "feed": "https://uizard.io/blog/feed",
    "itens": 15
   },
-  "registrobr": {
-   "aviso": "sem feed"
-  },
-  "rayso": {
-   "aviso": "sem feed"
-  },
   "perplexity": {
-   "aviso": "sem feed"
-  },
-  "huggingface": {
-   "aviso": "sem feed"
-  },
-  "unshortenit": {
-   "aviso": "sem feed"
-  },
-  "claude": {
    "aviso": "sem feed"
   },
   "replit": {
    "aviso": "sem feed"
   },
-  "bolt": {
+  "claude": {
+   "aviso": "sem feed"
+  },
+  "huggingface": {
    "aviso": "sem feed"
   },
   "v0": {
    "aviso": "sem feed"
   },
+  "unshortenit": {
+   "aviso": "sem feed"
+  },
   "runway": {
+   "aviso": "sem feed"
+  },
+  "bolt": {
    "aviso": "sem feed"
   },
   "elevenlabs": {
@@ -1082,13 +1082,16 @@
    "feed": "https://suno.com/blog/rss.xml",
    "itens": 50
   },
-  "otter": {
+  "napkin": {
    "aviso": "sem feed"
   },
   "gamma": {
    "aviso": "sem feed"
   },
-  "napkin": {
+  "otter": {
+   "aviso": "sem feed"
+  },
+  "jasper": {
    "aviso": "sem feed"
   },
   "gh-cobalt": {
@@ -1098,18 +1101,8 @@
    "feed": "https://github.com/mikf/gallery-dl/releases.atom",
    "itens": 10
   },
-  "jasper": {
-   "aviso": "sem feed"
-  },
-  "notionai": {
-   "aviso": "sem feed"
-  },
   "gh-searxng": {
    "aviso": "sem feed"
-  },
-  "gh-reactiveresume": {
-   "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
-   "itens": 10
   },
   "gh-libretranslate": {
    "feed": "https://github.com/LibreTranslate/LibreTranslate/releases.atom",
@@ -1119,13 +1112,16 @@
    "feed": "https://github.com/dani-garcia/vaultwarden/releases.atom",
    "itens": 10
   },
+  "gh-reactiveresume": {
+   "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
+   "itens": 10
+  },
   "gh-archivebox": {
    "feed": "https://github.com/ArchiveBox/ArchiveBox/releases.atom",
    "itens": 10
   },
-  "gh-localsend": {
-   "feed": "https://github.com/localsend/localsend/releases.atom",
-   "itens": 10
+  "notionai": {
+   "aviso": "sem feed"
   },
   "gh-suwayomi": {
    "feed": "https://github.com/Suwayomi/Suwayomi-Server/releases.atom",
@@ -1135,9 +1131,9 @@
    "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
    "itens": 10
   },
-  "did": {
-   "feed": "https://www.d-id.com/blog/feed",
-   "itens": 9
+  "gh-localsend": {
+   "feed": "https://github.com/localsend/localsend/releases.atom",
+   "itens": 10
   },
   "gh-langflow": {
    "feed": "https://github.com/langflow-ai/langflow/releases.atom",
@@ -1147,39 +1143,43 @@
    "feed": "https://github.com/Anil-matcha/Open-Generative-AI/releases.atom",
    "itens": 10
   },
+  "did": {
+   "feed": "https://www.d-id.com/blog/feed",
+   "itens": 9
+  },
+  "gh-openwebui": {
+   "feed": "https://github.com/open-webui/open-webui/releases.atom",
+   "itens": 10
+  },
   "gh-booktoskill": {
    "feed": "https://github.com/virgiliojr94/book-to-skill/releases.atom",
    "itens": 8
   },
-  "gh-openwebui": {
-   "feed": "https://github.com/open-webui/open-webui/releases.atom",
+  "gh-opennotebook": {
+   "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
    "itens": 10
   },
   "gh-browseruse": {
    "feed": "https://github.com/browser-use/browser-use/releases.atom",
    "itens": 10
   },
-  "gh-opennotebook": {
-   "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
-   "itens": 10
-  },
   "gh-crawl4ai": {
    "feed": "https://github.com/unclecode/crawl4ai/releases.atom",
    "itens": 10
-  },
-  "kling": {
-   "aviso": "sem feed"
   },
   "gh-maxun": {
    "feed": "https://github.com/getmaxun/maxun/releases.atom",
    "itens": 10
   },
-  "gh-claudejobsearch": {
+  "kling": {
    "aviso": "sem feed"
   },
   "gh-openseo": {
    "feed": "https://github.com/every-app/open-seo/releases.atom",
    "itens": 10
+  },
+  "gh-claudejobsearch": {
+   "aviso": "sem feed"
   },
   "gh-supabase": {
    "feed": "https://github.com/supabase/supabase/releases.atom",
@@ -1189,16 +1189,8 @@
    "feed": "https://github.com/petergyang/no-ai-slop/releases.atom",
    "itens": 7
   },
-  "gh-dify": {
-   "feed": "https://github.com/langgenius/dify/releases.atom",
-   "itens": 10
-  },
   "gh-stirlingpdf": {
    "feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom",
-   "itens": 10
-  },
-  "gh-openhands": {
-   "feed": "https://github.com/OpenHands/OpenHands/releases.atom",
    "itens": 10
   },
   "gh-omniroute": {
@@ -1207,6 +1199,14 @@
   },
   "gh-strix": {
    "feed": "https://github.com/usestrix/strix/releases.atom",
+   "itens": 10
+  },
+  "gh-openhands": {
+   "feed": "https://github.com/OpenHands/OpenHands/releases.atom",
+   "itens": 10
+  },
+  "gh-dify": {
+   "feed": "https://github.com/langgenius/dify/releases.atom",
    "itens": 10
   },
   "raphael": {
