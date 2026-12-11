@@ -1,35 +1,195 @@
 {
- "generatedAt": "2026-12-10T09:43:58.976Z",
+ "generatedAt": "2026-12-11T23:37:06.397Z",
  "items": [
   {
-   "id": "328804be2c1e",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups",
-   "summary": "The San Francisco Giants partnerships team uses Flows in ElevenCreative to create signage mockups for about 200 brands.",
-   "url": "https://elevenlabs.io/blog/san-francisco-giants",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/42h8e0dkj0q-giants-blog-cover-16x9.webp",
-   "date": "2026-12-10T12:00:00.000Z"
+   "id": "b7b21ec6a975",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.80rc5",
+   "summary": "Bump release version to 0.9.80rc5",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc5",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-11T23:30:40.000Z"
   },
   {
-   "id": "9e582ed74f04",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs",
-   "summary": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages.",
-   "url": "https://elevenlabs.io/blog/pocket-fm",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/u4ofi6x7vdn-PocketFM-1x1.webp",
-   "date": "2026-12-10T11:30:23.000Z"
+   "id": "f35035b627d4",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.80rc4",
+   "summary": "Bump release version to 0.9.80rc4",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc4",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-11T23:20:34.000Z"
   },
   {
-   "id": "379f2260c474",
+   "id": "60a884f6fadc",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.80rc3",
+   "summary": "Bump release version to 0.9.80rc3",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc3",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-11T23:12:35.000Z"
+  },
+  {
+   "id": "cec978d14990",
+   "sourceId": "gh-omniroute",
+   "sourceName": "OmniRoute",
+   "title": "OmniRoute · Radar catalog export (rolling)",
+   "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
+   "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+   "date": "2026-12-11T20:30:33.000Z"
+  },
+  {
+   "id": "85181a00e216",
+   "sourceId": "gh-strix",
+   "sourceName": "Strix",
+   "title": "Strix · v1.8.1",
+   "summary": "What's Changed fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in #1875 Pause the scan when the LLM provider account is out of quota or credits by @devin-ai-integration [bot] in #1826 Add inte…",
+   "url": "https://github.com/usestrix/strix/releases/tag/v1.8.1",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+   "date": "2026-12-11T19:44:50.000Z"
+  },
+  {
+   "id": "a0beaac744c1",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "Introducing GPT‑6.3 Astra",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+   "date": "2026-12-11T19:00:00.000Z"
+  },
+  {
+   "id": "01c2aa5cce2a",
+   "sourceId": "gh-changedetection",
+   "sourceName": "Changedetection.io",
+   "title": "Changedetection.io · 0.71.3",
+   "summary": "What's Changed Mainly important security fixes and a couple of minor fixes from previous release UI - Edit page of a watch with a plugin processor: no more 500, and its settings show as saved by @dgtlmoon in #4928 Security - /static/plugin…",
+   "url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.3",
+   "image": "https://avatars.githubusercontent.com/u/275001?s=60&v=4",
+   "date": "2026-12-11T17:41:36.000Z"
+  },
+  {
+   "id": "968ec02ec5e8",
    "sourceId": "elevenlabs",
    "sourceName": "ElevenLabs",
-   "title": "Urban Company scales partner support by 6x with voice agents",
-   "summary": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs",
-   "url": "https://elevenlabs.io/blog/urbancompany",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ol5p3lvtcp-UC-1x1.webp",
-   "date": "2026-12-10T11:30:00.000Z"
+   "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
+   "summary": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
+   "url": "https://elevenlabs.io/blog/llm-as-a-judge",
+   "image": "https://elevenlabs.io/cover.png",
+   "date": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "9ee452b10c9d",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
+   "summary": "The ElevenLabs API's new official SDKs for Rust, Go, Java, C#, Ruby, and PHP, generated from the same OpenAPI spec as the Python and TypeScript SDKs.",
+   "url": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4enqjjc9pwi-new-sdks-16-9.webp",
+   "date": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "a0870c2ab5b2",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "Accelerating protection against post-quantum attacks",
+   "summary": "Hybrid post-quantum key exchange now protects connections to ElevenAPI, ElevenCreative, and ElevenAgents phone lines that carry customers' voice data",
+   "url": "https://elevenlabs.io/blog/post-quantum",
+   "image": "https://elevenlabs.io/cover.png",
+   "date": "2026-12-11T12:00:00.000Z"
+  },
+  {
+   "id": "efb3682ad4e7",
+   "sourceId": "openculture",
+   "sourceName": "Open Culture",
+   "title": "The Most Famous Killing in History: How Julius Caesar Was Actually Assassinated, Re-Created in 3D Animation",
+   "summary": "The assassination of Julius Caesar took place more than two millennia ago, but we all know how it went down. We’ve seen Brutus slay him at the movies in Joseph L. Mankiewicz’s Julius Caesar and Cleopatra , on TV in the series Rome , and on…",
+   "url": "https://www.openculture.com/2026/12/how-julius-caesar-was-actually-assassinated.html",
+   "image": "https://i.ytimg.com/vi/Nz7BoIlLdAc/maxresdefault.jpg",
+   "date": "2026-12-11T09:00:40.000Z"
+  },
+  {
+   "id": "1287e8d379cd",
+   "sourceId": "gh-dify",
+   "sourceName": "Dify",
+   "title": "Dify · v1.21.0",
+   "summary": "Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails. Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-t…",
+   "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
+   "image": "https://avatars.githubusercontent.com/u/12965714?s=60&v=4",
+   "date": "2026-12-11T08:19:38.000Z"
+  },
+  {
+   "id": "381b040dbe27",
+   "sourceId": "gh-openhands",
+   "sourceName": "OpenHands",
+   "title": "OpenHands · v1.53.0",
+   "summary": "1.53.0 (2026-12-11) What's Changed Features feat(automations): Edit and delete custom event sources in Automate by @DevinVinson in #20455 Bug Fixes fix(digitalocean): keep sign-in text buttons readable on hover in light themes by @enyst in…",
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0",
+   "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
+   "date": "2026-12-11T02:33:49.000Z"
+  },
+  {
+   "id": "d0e0a6fdf672",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · v1.15.0.dev3",
+   "summary": "Langflow nightly v1.15.0.dev3",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev3",
+   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
+   "date": "2026-12-11T00:28:35.000Z"
+  },
+  {
+   "id": "e9e709dd7903",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "id": "951210a82253",
+   "sourceId": "gh-changedetection",
+   "sourceName": "Changedetection.io",
+   "title": "Changedetection.io · 0.71.2",
+   "summary": "What's Changed Notifications - Sender's log kept for delivered sends, without passwords and tokens; Job ID on each notification by @dgtlmoon in #4849 Tests - Notification queue: flaky test_pause_all_sending_edit_and_send_now, the applicati…",
+   "url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.71.2",
+   "image": "https://avatars.githubusercontent.com/u/275001?s=60&v=4",
+   "date": "2026-12-10T20:29:54.000Z"
+  },
+  {
+   "id": "cf41533a91b8",
+   "sourceId": "gh-openhands",
+   "sourceName": "OpenHands",
+   "title": "OpenHands · v1.52.0",
+   "summary": "1.52.0 (2026-12-10) What's Changed Features feat(conversation): filter, group and attribute the conversations shared with a team org (OHE-4254) by @hieptl in #20316 feat(sidebar): start a new conversation in a new or the same workspace of…",
+   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0",
+   "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
+   "date": "2026-12-10T16:09:36.000Z"
+  },
+  {
+   "id": "6038bf24f14a",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "Investing in San Francisco",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-10T15:00:00.000Z"
+  },
+  {
+   "id": "dd7965f614c3",
+   "sourceId": "openculture",
+   "sourceName": "Open Culture",
+   "title": "What Really Happened to the Library of Alexandria? A Historian Sets the Record Straight",
+   "summary": "The Library of Alexandria has remained a symbol much longer than it ever existed as a place. It has demonstrated its symbolic value in works from Gibbon’s account of Rome’s decline and fall to the Hollywood spectacle of Cleopatra to Carl S…",
+   "url": "https://www.openculture.com/2026/12/what-really-happened-to-the-library-of-alexandria.html",
+   "image": "https://i.ytimg.com/vi/M4WU8gqrgsQ/maxresdefault.jpg",
+   "date": "2026-12-10T10:00:21.000Z"
   },
   {
    "id": "c482ffd02915",
@@ -40,46 +200,6 @@
    "url": "https://www.openculture.com/2026/12/wearable-books-in-medieval-times.html",
    "image": "https://cdn8.openculture.com/2026/12/09215555/Parchement-fragment-inside-dress-from-Wienhausen-1.jpg",
    "date": "2026-12-10T09:00:12.000Z"
-  },
-  {
-   "id": "efc1377c3b31",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · v0.9.78rc952",
-   "summary": "Bump release version to 0.9.78rc952",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.78rc952",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-10T05:01:27.000Z"
-  },
-  {
-   "id": "bce125cda3ff",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.78rc952",
-   "summary": "Bump release version to 0.9.78rc952",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.78rc952",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-10T05:01:27.000Z"
-  },
-  {
-   "id": "099270e4ca5a",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · v0.9.78rc951",
-   "summary": "Bump release version to 0.9.78rc951",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/v0.9.78rc951",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-10T04:26:31.000Z"
-  },
-  {
-   "id": "cec978d14990",
-   "sourceId": "gh-omniroute",
-   "sourceName": "OmniRoute",
-   "title": "OmniRoute · Radar catalog export (rolling)",
-   "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
-   "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
-   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-   "date": "2026-12-10T03:33:17.000Z"
   },
   {
    "id": "85b41ab137dd",
@@ -102,16 +222,6 @@
    "date": "2026-12-09T19:58:47.000Z"
   },
   {
-   "id": "550e879ddd76",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-09T18:00:00.000Z"
-  },
-  {
    "id": "8b29ffd38eb2",
    "sourceId": "wayback",
    "sourceName": "Wayback Machine",
@@ -122,26 +232,6 @@
    "date": "2026-12-09T16:55:16.000Z"
   },
   {
-   "id": "cb517d005a38",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-09T16:00:00.000Z"
-  },
-  {
-   "id": "7c93dd76e2c0",
-   "sourceId": "openculture",
-   "sourceName": "Open Culture",
-   "title": "Bill Murray Reads Walt Whitman, Hemingway & Other Writers at the Acropolis in Athens",
-   "summary": "In 2013, while filming The Monuments Men in Berlin, Bill Murray boarded a flight to New York. His seatmate approached lugging a large musical-instrument case. “Are you going to be able to fit that thing in the overhead?” asked Murray. The…",
-   "url": "https://www.openculture.com/2026/12/bill-murray-reads-walt-whitman-hemingway-other-writers-at-the-acropolis-in-athens.html",
-   "image": "https://i.ytimg.com/vi/l94Ky7cYrZg/maxresdefault.jpg",
-   "date": "2026-12-09T10:00:22.000Z"
-  },
-  {
    "id": "1594522a0f43",
    "sourceId": "did",
    "sourceName": "D-ID",
@@ -150,26 +240,6 @@
    "url": "https://www.d-id.com/blog/best-7-heygen-alternatives/",
    "image": "https://www.d-id.com/wp-content/uploads/2026/01/82513c0a-1f9e-4be4-bac0-17889fdd909e-1.png",
    "date": "2026-12-09T09:29:40.000Z"
-  },
-  {
-   "id": "856d99d4cb76",
-   "sourceId": "openculture",
-   "sourceName": "Open Culture",
-   "title": "Watch the Completely Unsafe, Vertigo-Inducing Footage of Workers Building New York’s Iconic Skyscrapers",
-   "summary": "Would anyone in their right mind sign up for a job that had a high risk of mortality/disability? Or a job where red hot metal is being hurled directly at your face? Back in the 1920s this was the lot of the men who built New York’s skyline…",
-   "url": "https://www.openculture.com/2026/12/completely-unsafe-vertigo-inducing-footage-of-workers-building-new-yorks-iconic-skyscrapers.html",
-   "image": "https://i.ytimg.com/vi/gDN4c2wnx3E/maxresdefault.jpg",
-   "date": "2026-12-09T09:00:42.000Z"
-  },
-  {
-   "id": "e76431827bf2",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "How much water and electricity does AI use?",
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/7Aae6wokZ2a4HDnvg2n2sD/a3684220c0b37e946e680650fa819426/how-much-water-and-electricity-does-ai-use-social.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-09T09:00:00.000Z"
   },
   {
    "id": "7417613619d6",
@@ -190,16 +260,6 @@
    "url": "https://github.com/langgenius/dify/releases/tag/1.20.0",
    "image": "https://avatars.githubusercontent.com/u/12965714?s=60&v=4",
    "date": "2026-12-09T01:26:25.000Z"
-  },
-  {
-   "id": "aaea5bdcbc65",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.15.0.dev0",
-   "summary": "Langflow nightly v1.15.0.dev0",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev0",
-   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-09T00:24:09.000Z"
   },
   {
    "id": "5ea5dc2c3586",
@@ -262,16 +322,6 @@
    "date": "2026-12-07T17:18:00.000Z"
   },
   {
-   "id": "d5262f937a48",
-   "sourceId": "gh-openhands",
-   "sourceName": "OpenHands",
-   "title": "OpenHands · v1.50.0",
-   "summary": "1.50.0 (2026-12-07) What's Changed Features feat(settings): show running OpenHands package versions by @niebloomj in #19977 Bug Fixes fix(chat): skip Web Speech dictation in the desktop app by @VascoSch92 in #20178 fix(chat): raise hook ev…",
-   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0",
-   "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
-   "date": "2026-12-07T10:23:17.000Z"
-  },
-  {
    "id": "36b0c86150b3",
    "sourceId": "gh-omniroute",
    "sourceName": "OmniRoute",
@@ -280,16 +330,6 @@
    "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55",
    "image": "https://avatars.githubusercontent.com/u/8016841?s=60&v=4",
    "date": "2026-12-06T17:11:43.000Z"
-  },
-  {
-   "id": "eec59b24a3b4",
-   "sourceId": "gh-openhands",
-   "sourceName": "OpenHands",
-   "title": "OpenHands · v1.49.0",
-   "summary": "1.49.0 (2026-12-03) What's Changed Features feat(automations): select multiple events with searchable provider labels by @ak684 in #19462 Bug Fixes fix(settings): stop combobox chevron from covering clear button by @alaettin10 in #20133 Do…",
-   "url": "https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0",
-   "image": "https://avatars.githubusercontent.com/u/225919603?s=60&v=4",
-   "date": "2026-12-05T02:22:36.000Z"
   },
   {
    "id": "84fa6c221046",
@@ -622,16 +662,6 @@
    "date": "2026-11-19T13:22:36.000Z"
   },
   {
-   "id": "bd14aa1d9c81",
-   "sourceId": "gh-changedetection",
-   "sourceName": "Changedetection.io",
-   "title": "Changedetection.io · 0.70.4",
-   "summary": "What's Changed Third-party licences - update docs/THIRD-PARTY-LICENSES.md by @github-actions[bot] in #4714 fix: keep jinja2 blocks intact when splitting tags from imported URLs ( #1516 ) by @ebarkhordar in #4259 Update regex requirement fr…",
-   "url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.70.4",
-   "image": "https://avatars.githubusercontent.com/u/275001?s=60&v=4",
-   "date": "2026-11-19T11:07:21.000Z"
-  },
-  {
    "id": "d599fed7cd3d",
    "sourceId": "gh-stirlingpdf",
    "sourceName": "Stirling PDF",
@@ -690,16 +720,6 @@
    "url": "https://github.com/usestrix/strix/releases/tag/v1.7.1",
    "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
    "date": "2026-11-10T21:24:38.000Z"
-  },
-  {
-   "id": "f4cd2402b8e3",
-   "sourceId": "gh-changedetection",
-   "sourceName": "Changedetection.io",
-   "title": "Changedetection.io · 0.70.3",
-   "summary": "What's Changed Update pytest requirement from ~=9.1 to ~=9.2 by @dependabot [bot] in #4692 Update python-engineio requirement from <5,>=4.14.0 to >=4.15.1,<5 by @dependabot [bot] in #4693 Update flask-socketio requirement from <6,>=5.7.0 t…",
-   "url": "https://github.com/dgtlmoon/changedetection.io/releases/tag/0.70.3",
-   "image": "https://avatars.githubusercontent.com/u/275001?s=60&v=4",
-   "date": "2026-11-09T14:57:31.000Z"
   },
   {
    "id": "47ed0f8aa3d0",
@@ -762,16 +782,6 @@
    "date": "2026-10-25T01:45:40.000Z"
   },
   {
-   "id": "2f533b8e9395",
-   "sourceId": "gh-dify",
-   "sourceName": "Dify",
-   "title": "Dify · v1.18.0 — Smarter Agent Routing, Portable Apps, Deeper Workflow Visibility",
-   "summary": "Dify 1.18.0 brings Agents that route workflows , portable app packages , deeper visibility into nested workflow runs , and the opt-in Agent Knowledge Base experience. OpenAPI and the new difyctl expand how you build and manage apps from th…",
-   "url": "https://github.com/langgenius/dify/releases/tag/1.18.0",
-   "image": "https://avatars.githubusercontent.com/u/16485841?s=60&v=4",
-   "date": "2026-10-23T06:35:41.000Z"
-  },
-  {
    "id": "16316f176021",
    "sourceId": "gh-crawl4ai",
    "sourceName": "Crawl4AI",
@@ -790,16 +800,6 @@
    "url": "https://github.com/dani-garcia/vaultwarden/releases/tag/1.37.4",
    "image": "https://avatars.githubusercontent.com/u/725423?s=60&v=4",
    "date": "2026-10-06T11:30:54.000Z"
-  },
-  {
-   "id": "07b59d10f873",
-   "sourceId": "gh-strix",
-   "sourceName": "Strix",
-   "title": "Strix · v1.7.0",
-   "summary": "What's Changed fix(models): frontier model check matches the model name only, never the provider route by @0xallam in #1280 feat(reporting): link HTTP exchange evidence by @bearsyankees in #1281 feat(prompts): require http_exchange_ids for…",
-   "url": "https://github.com/usestrix/strix/releases/tag/v1.7.0",
-   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-   "date": "2026-10-05T02:53:24.000Z"
   },
   {
    "id": "c2180be50d11",
@@ -892,6 +892,16 @@
    "date": "2026-07-27T01:45:37.000Z"
   },
   {
+   "id": "473ff9aa77cc",
+   "sourceId": "photoroom",
+   "sourceName": "Photoroom",
+   "title": "The good, the bad, and the ugly of our agentic coding factory",
+   "summary": "",
+   "url": "https://www.photoroom.com/inside-photoroom/the-good-the-bad-and-the-ugly-of-our-agentic-coding-factory",
+   "image": "https://storyblok-cdn.photoroom.com/f/191576/1066x600/0c0dc39171/agentic-coding-factory-cover.webp/m/1200x0/filters:format(jpeg):quality(80):no_upscale()",
+   "date": null
+  },
+  {
    "id": "a9977ae9aabe",
    "sourceId": "photoroom",
    "sourceName": "Photoroom",
@@ -910,22 +920,12 @@
    "url": "https://www.photoroom.com/inside-photoroom/automated-model-deployment-in-an-hour",
    "image": "https://storyblok-cdn.photoroom.com/f/191576/2132x1200/c42cadebaa/quick-deploy-cover-diagram.webp/m/1200x0/filters:format(jpeg):quality(80):no_upscale()",
    "date": null
-  },
-  {
-   "id": "2a09e6728682",
-   "sourceId": "photoroom",
-   "sourceName": "Photoroom",
-   "title": "What's new in product: November 2026",
-   "summary": "",
-   "url": "https://www.photoroom.com/inside-photoroom/what-s-new-in-product-november-2026",
-   "image": "https://storyblok-cdn.photoroom.com/f/191576/2132x1200/25772db7c1/coverm.webp/m/1200x0/filters:format(jpeg):quality(80):no_upscale()",
-   "date": null
   }
  ],
  "report": {
   "chatgpt": {
    "feed": "https://openai.com/news/rss.xml",
-   "itens": 1453
+   "itens": 1459
   },
   "canva": {
    "aviso": "sem feed"
@@ -946,13 +946,13 @@
   "tec": {
    "aviso": "sem feed"
   },
-  "arena": {
-   "aviso": "sem feed"
-  },
   "123apps": {
    "aviso": "sem feed"
   },
   "alternativeto": {
+   "aviso": "sem feed"
+  },
+  "neapay": {
    "aviso": "sem feed"
   },
   "escolavirtual": {
@@ -961,36 +961,36 @@
   "gutenberg": {
    "aviso": "sem feed"
   },
-  "neapay": {
+  "arena": {
    "aviso": "sem feed"
   },
   "openculture": {
    "feed": "https://www.openculture.com/feed",
    "itens": 15
   },
-  "justwatch": {
-   "aviso": "sem feed"
-  },
   "wayback": {
    "feed": "https://blog.archive.org/feed/",
    "itens": 10
   },
-  "wolframalpha": {
-   "aviso": "sem feed"
-  },
   "poe": {
    "aviso": "sem feed"
   },
-  "photopea": {
+  "wolframalpha": {
    "aviso": "sem feed"
   },
-  "pdf24": {
+  "justwatch": {
+   "aviso": "sem feed"
+  },
+  "squoosh": {
    "aviso": "sem feed"
   },
   "cleanup": {
    "aviso": "sem feed"
   },
-  "squoosh": {
+  "photopea": {
+   "aviso": "sem feed"
+  },
+  "carbon": {
    "aviso": "sem feed"
   },
   "smartmockups": {
@@ -1000,10 +1000,10 @@
    "feed": "https://www.troyhunt.com/rss/",
    "itens": 15
   },
-  "shots": {
+  "pdf24": {
    "aviso": "sem feed"
   },
-  "carbon": {
+  "shots": {
    "aviso": "sem feed"
   },
   "earthtimelapse": {
@@ -1012,32 +1012,23 @@
   "removebg": {
    "aviso": "sem feed"
   },
-  "unscreen": {
-   "aviso": "sem feed"
-  },
-  "speedtest": {
-   "aviso": "sem feed"
-  },
   "photoroom": {
    "feed": "https://www.photoroom.com/feed/inside-photoroom",
-   "itens": 111
+   "itens": 112
   },
-  "magnific": {
-   "aviso": "sem feed"
-  },
-  "krea": {
+  "unscreen": {
    "aviso": "sem feed"
   },
   "clipdrop": {
    "aviso": "sem feed"
   },
-  "pairdrop": {
+  "speedtest": {
    "aviso": "sem feed"
   },
-  "cursor": {
+  "magnific": {
    "aviso": "sem feed"
   },
-  "rayso": {
+  "krea": {
    "aviso": "sem feed"
   },
   "registrobr": {
@@ -1047,38 +1038,44 @@
    "feed": "https://uizard.io/blog/feed",
    "itens": 15
   },
+  "rayso": {
+   "aviso": "sem feed"
+  },
+  "pairdrop": {
+   "aviso": "sem feed"
+  },
+  "cursor": {
+   "aviso": "sem feed"
+  },
   "perplexity": {
    "aviso": "sem feed"
   },
   "replit": {
    "aviso": "sem feed"
   },
-  "huggingface": {
+  "claude": {
    "aviso": "sem feed"
   },
-  "bolt": {
+  "huggingface": {
    "aviso": "sem feed"
   },
   "unshortenit": {
    "aviso": "sem feed"
   },
-  "claude": {
-   "aviso": "sem feed"
-  },
-  "runway": {
-   "aviso": "sem feed"
-  },
   "v0": {
    "aviso": "sem feed"
   },
-  "opusclip": {
+  "runway": {
    "aviso": "sem feed"
   },
   "elevenlabs": {
    "feed": "https://elevenlabs.io/blog/rss.xml",
    "itens": 50
   },
-  "otter": {
+  "bolt": {
+   "aviso": "sem feed"
+  },
+  "opusclip": {
    "aviso": "sem feed"
   },
   "suno": {
@@ -1091,6 +1088,9 @@
   "napkin": {
    "aviso": "sem feed"
   },
+  "otter": {
+   "aviso": "sem feed"
+  },
   "gh-cobalt": {
    "aviso": "sem feed"
   },
@@ -1100,9 +1100,6 @@
   "gh-gallerydl": {
    "feed": "https://github.com/mikf/gallery-dl/releases.atom",
    "itens": 10
-  },
-  "notionai": {
-   "aviso": "sem feed"
   },
   "gh-searxng": {
    "aviso": "sem feed"
@@ -1114,6 +1111,9 @@
   "gh-vaultwarden": {
    "feed": "https://github.com/dani-garcia/vaultwarden/releases.atom",
    "itens": 10
+  },
+  "notionai": {
+   "aviso": "sem feed"
   },
   "gh-reactiveresume": {
    "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
@@ -1127,17 +1127,20 @@
    "feed": "https://github.com/localsend/localsend/releases.atom",
    "itens": 10
   },
-  "gh-changedetection": {
-   "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
-   "itens": 10
-  },
   "gh-suwayomi": {
    "feed": "https://github.com/Suwayomi/Suwayomi-Server/releases.atom",
+   "itens": 10
+  },
+  "gh-changedetection": {
+   "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
    "itens": 10
   },
   "gh-langflow": {
    "feed": "https://github.com/langflow-ai/langflow/releases.atom",
    "itens": 10
+  },
+  "kling": {
+   "aviso": "sem feed"
   },
   "gh-opengenerativeai": {
    "feed": "https://github.com/Anil-matcha/Open-Generative-AI/releases.atom",
@@ -1147,47 +1150,44 @@
    "feed": "https://github.com/open-webui/open-webui/releases.atom",
    "itens": 10
   },
-  "gh-booktoskill": {
-   "feed": "https://github.com/virgiliojr94/book-to-skill/releases.atom",
-   "itens": 8
-  },
-  "kling": {
-   "aviso": "sem feed"
-  },
   "did": {
    "feed": "https://www.d-id.com/blog/feed",
    "itens": 9
   },
-  "gh-browseruse": {
-   "feed": "https://github.com/browser-use/browser-use/releases.atom",
+  "gh-booktoskill": {
+   "feed": "https://github.com/virgiliojr94/book-to-skill/releases.atom",
+   "itens": 8
+  },
+  "gh-opennotebook": {
+   "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
    "itens": 10
   },
   "gh-crawl4ai": {
    "feed": "https://github.com/unclecode/crawl4ai/releases.atom",
    "itens": 10
   },
-  "gh-opennotebook": {
-   "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
+  "gh-browseruse": {
+   "feed": "https://github.com/browser-use/browser-use/releases.atom",
    "itens": 10
   },
   "gh-claudejobsearch": {
    "aviso": "sem feed"
   },
-  "gh-dify": {
-   "feed": "https://github.com/langgenius/dify/releases.atom",
+  "gh-maxun": {
+   "feed": "https://github.com/getmaxun/maxun/releases.atom",
    "itens": 10
   },
   "gh-openseo": {
    "feed": "https://github.com/every-app/open-seo/releases.atom",
    "itens": 10
   },
+  "gh-dify": {
+   "feed": "https://github.com/langgenius/dify/releases.atom",
+   "itens": 10
+  },
   "gh-noaislop": {
    "feed": "https://github.com/petergyang/no-ai-slop/releases.atom",
    "itens": 7
-  },
-  "gh-maxun": {
-   "feed": "https://github.com/getmaxun/maxun/releases.atom",
-   "itens": 10
   },
   "gh-supabase": {
    "feed": "https://github.com/supabase/supabase/releases.atom",
@@ -1197,16 +1197,16 @@
    "feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom",
    "itens": 10
   },
-  "gh-omniroute": {
-   "feed": "https://github.com/diegosouzapw/OmniRoute/releases.atom",
-   "itens": 10
-  },
   "gh-strix": {
    "feed": "https://github.com/usestrix/strix/releases.atom",
    "itens": 10
   },
   "gh-openhands": {
    "feed": "https://github.com/OpenHands/OpenHands/releases.atom",
+   "itens": 10
+  },
+  "gh-omniroute": {
+   "feed": "https://github.com/diegosouzapw/OmniRoute/releases.atom",
    "itens": 10
   },
   "raphael": {
