@@ -1,6 +1,146 @@
 {
- "generatedAt": "2026-12-15T12:03:04.121Z",
+ "generatedAt": "2026-12-16T05:59:22.745Z",
  "items": [
+  {
+   "id": "0ced037fccf7",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "Introducing Voice Design v4",
+   "summary": "Voice Design v4 produces more natural results and captures regional accents with greater nuance, from accents to sublte nuances like a lisp.",
+   "url": "https://elevenlabs.io/blog/voice-design-v4",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qzppggh28s8-voice-design_-landscape.webp",
+   "date": "2026-12-16T12:00:00.000Z"
+  },
+  {
+   "id": "cec978d14990",
+   "sourceId": "gh-omniroute",
+   "sourceName": "OmniRoute",
+   "title": "OmniRoute · Radar catalog export (rolling)",
+   "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
+   "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+   "date": "2026-12-16T03:24:36.000Z"
+  },
+  {
+   "id": "0aedce7b5cce",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.80rc147",
+   "summary": "Bump release version to 0.9.80rc147",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc147",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-16T00:52:14.000Z"
+  },
+  {
+   "id": "afd794d86399",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.80rc146",
+   "summary": "Bump release version to 0.9.80rc146",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc146",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-16T00:37:48.000Z"
+  },
+  {
+   "id": "96f025cee4c2",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · v1.15.0.dev7",
+   "summary": "Langflow nightly v1.15.0.dev7",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev7",
+   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
+   "date": "2026-12-16T00:25:09.000Z"
+  },
+  {
+   "id": "ca5b8e26cf94",
+   "sourceId": "gh-archivebox",
+   "sourceName": "ArchiveBox",
+   "title": "ArchiveBox · release-candidate/0.9.80rc145",
+   "summary": "Bump release version to 0.9.80rc145",
+   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc145",
+   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
+   "date": "2026-12-16T00:07:04.000Z"
+  },
+  {
+   "id": "ada3c5732d2e",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · 1.14.1",
+   "summary": "Component compatibility changes No acknowledged component contract breaks were found. What's Changed ✨ New Features feat(triggers): full-page events, simpler UI, scheduler fixes by @Cristhianzl in #17069 🐛 Bug Fixes fix(ci): tag nightlies…",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.14.1",
+   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+   "date": "2026-12-15T23:06:16.000Z"
+  },
+  {
+   "id": "3234257a61f6",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "The judgement bubble",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-15T18:00:00.000Z"
+  },
+  {
+   "id": "4474ad40f155",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "Dynamic Weird Machine Programming",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-15T18:00:00.000Z"
+  },
+  {
+   "id": "5baa981f7252",
+   "sourceId": "gh-openseo",
+   "sourceName": "OpenSEO",
+   "title": "OpenSEO · v0.1.36",
+   "summary": "Scheduled site audits, Google Maps rank checks, and new analytics integrations. What's new Schedule site audits weekly or at the end of each month Schedule Google Maps rank checks for each business in Local SEO Connect PostHog, Plausible,…",
+   "url": "https://github.com/every-app/open-seo/releases/tag/v0.1.36",
+   "image": "https://avatars.githubusercontent.com/u/51297686?s=60&v=4",
+   "date": "2026-12-15T17:58:12.000Z"
+  },
+  {
+   "id": "d2237014d21e",
+   "sourceId": "hibp",
+   "sourceName": "Have I Been Pwned",
+   "title": "Introducing Pwned Rewind: Your Data Breach History in Review",
+   "summary": "I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where&apos;s my Have I Been Pwned version? Pondering this right as C…",
+   "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/2026-12-15_16-12-08.jpg",
+   "date": "2026-12-15T16:05:21.000Z"
+  },
+  {
+   "id": "086fb7807cb1",
+   "sourceId": "openculture",
+   "sourceName": "Open Culture",
+   "title": "The Complete Sherlock Holmes Audiobook Collection: Listen to All the Novels & Stories in a 65-Hour Recording",
+   "summary": "Sir Arthur Conan Doyle seemed to kill off Sherlock Holmes in 1893, contriving to have the consulting detective and his arch-nemesis Professor Moriarty plunge off a Swiss waterfall. But Doyle’s growing distaste for his own famous creation p…",
+   "url": "https://www.openculture.com/2026/12/the-complete-sherlock-holmes-audiobook-collection.html",
+   "image": "https://i.ytimg.com/vi/A4TU2h_rDlM/maxresdefault.jpg",
+   "date": "2026-12-15T14:48:03.000Z"
+  },
+  {
+   "id": "de4944140ae7",
+   "sourceId": "hibp",
+   "sourceName": "Have I Been Pwned",
+   "title": "Weekly Update 534: Live from Vienna, all the week’s data breaches",
+   "summary": "These are genuinely unprecedented times. We&apos;re presently at a rate of breaches we&apos;ve not seen before, and Australia has undoubtedly been hardest hit. Not deliberately - there&apos;s no \"let&apos;s target Australia\" agreement betw…",
+   "url": "https://www.troyhunt.com/weekly-update-534/",
+   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/maxresdefault--1--1.jpg",
+   "date": "2026-12-15T13:15:56.000Z"
+  },
+  {
+   "id": "636145df6506",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "Session border controller: How it secures voice networks",
+   "summary": "Learn what a session border controller (SBC) does, how it secures VoIP with TLS/SRTP encryption and NAT traversal, and how to connect one to ElevenLabs.",
+   "url": "https://elevenlabs.io/blog/session-border-controller",
+   "image": "https://elevenlabs.io/cover.png",
+   "date": "2026-12-15T12:00:00.000Z"
+  },
   {
    "id": "a3e56ad4ab5f",
    "sourceId": "elevenlabs",
@@ -22,44 +162,14 @@
    "date": "2026-12-15T09:00:21.000Z"
   },
   {
-   "id": "4979db25e9ce",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.80rc106",
-   "summary": "Bump release version to 0.9.80rc106",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc106",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-15T06:21:22.000Z"
-  },
-  {
-   "id": "8a1f908896d8",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.80rc105",
-   "summary": "Bump release version to 0.9.80rc105",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc105",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-15T06:06:38.000Z"
-  },
-  {
-   "id": "bd50ee5f6842",
-   "sourceId": "gh-archivebox",
-   "sourceName": "ArchiveBox",
-   "title": "ArchiveBox · release-candidate/0.9.80rc104",
-   "summary": "Bump release version to 0.9.80rc104",
-   "url": "https://github.com/ArchiveBox/ArchiveBox/releases/tag/release-candidate%2F0.9.80rc104",
-   "image": "https://avatars.githubusercontent.com/u/511499?s=60&v=4",
-   "date": "2026-12-15T05:51:56.000Z"
-  },
-  {
-   "id": "cec978d14990",
-   "sourceId": "gh-omniroute",
-   "sourceName": "OmniRoute",
-   "title": "OmniRoute · Radar catalog export (rolling)",
-   "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
-   "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
-   "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-   "date": "2026-12-15T03:32:22.000Z"
+   "id": "b998739adf02",
+   "sourceId": "chatgpt",
+   "sourceName": "ChatGPT",
+   "title": "How Meesho lets AI clear low-risk pull requests",
+   "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
+   "date": "2026-12-15T08:00:00.000Z"
   },
   {
    "id": "18b650fa8d7c",
@@ -72,16 +182,6 @@
    "date": "2026-12-15T00:28:28.000Z"
   },
   {
-   "id": "596894ac2d3e",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "url": "https://openai.com/index/norad-tracks-santa-2026",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
-   "date": "2026-12-14T20:00:00.000Z"
-  },
-  {
    "id": "97eae759f38c",
    "sourceId": "wayback",
    "sourceName": "Wayback Machine",
@@ -90,26 +190,6 @@
    "url": "https://blog.archive.org/2026/12/14/coming-january-1/",
    "image": "https://blog.archive.org/wp-content/uploads/2026/12/JoyofCooking-cover-crop-686x1024.jpg",
    "date": "2026-12-14T18:25:02.000Z"
-  },
-  {
-   "id": "250fe17bbcbb",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "Meet Skydive",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "url": "https://openai.com/index/meet-skydive",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-14T18:00:00.000Z"
-  },
-  {
-   "id": "6b47347d51fb",
-   "sourceId": "chatgpt",
-   "sourceName": "ChatGPT",
-   "title": "Is insurance the answer?",
-   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "url": "https://openai.com/index/is-insurance-the-answer",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
-   "date": "2026-12-14T18:00:00.000Z"
   },
   {
    "id": "5eb6d53f34ae",
@@ -132,26 +212,6 @@
    "date": "2026-12-14T16:53:00.000Z"
   },
   {
-   "id": "a9429760ca2b",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "Call center metrics that improve customer experience",
-   "summary": "Learn which key call center metrics to track for human and AI agents, from service level and customer satisfaction to automated resolution and escalations.",
-   "url": "https://elevenlabs.io/blog/call-center-metrics",
-   "image": "https://elevenlabs.io/cover.png",
-   "date": "2026-12-14T12:00:00.000Z"
-  },
-  {
-   "id": "46b5de8e67b3",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "New in ElevenAgents Architect: self-improving mode, goals, reports, and more",
-   "summary": "Set a goal and ElevenAgents Architect analyzes your conversations and proposes agent changes, routines and campaigns to reach it.",
-   "url": "https://elevenlabs.io/blog/new-in-elevenagents-architect",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/o5gyfqx27mq-architect-launch-blog-cover.webp",
-   "date": "2026-12-14T12:00:00.000Z"
-  },
-  {
    "id": "5bcfc26e71c7",
    "sourceId": "openculture",
    "sourceName": "Open Culture",
@@ -162,16 +222,6 @@
    "date": "2026-12-14T10:00:43.000Z"
   },
   {
-   "id": "0c572722c665",
-   "sourceId": "openculture",
-   "sourceName": "Open Culture",
-   "title": "Why Scientists Can’t Recreate the Sound of Stradivarius Violins: The Mystery of Their Inimitable Sound",
-   "summary": "In his influential 1936 essay, “The Work of Art in the Age of Mechanical Reproduction,” critic Walter Benjamin used the word “aura” to describe an artwork’s “presence in time and space” — an explanation of the thrill, or chill, we get from…",
-   "url": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
-   "image": "https://i.ytimg.com/vi/zOtQQRf0Fzc/maxresdefault.jpg",
-   "date": "2026-12-14T09:00:20.000Z"
-  },
-  {
    "id": "1287e8d379cd",
    "sourceId": "gh-dify",
    "sourceName": "Dify",
@@ -180,16 +230,6 @@
    "url": "https://github.com/langgenius/dify/releases/tag/1.21.0",
    "image": "https://avatars.githubusercontent.com/u/12965714?s=60&v=4",
    "date": "2026-12-14T04:21:05.000Z"
-  },
-  {
-   "id": "05bf8f3d0c88",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.15.0.dev5",
-   "summary": "Langflow nightly v1.15.0.dev5",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev5",
-   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-14T00:30:22.000Z"
   },
   {
    "id": "58674e644643",
@@ -210,16 +250,6 @@
    "url": "https://github.com/getmaxun/maxun/releases/tag/v0.1.2",
    "image": "https://avatars.githubusercontent.com/u/76456498?s=60&v=4",
    "date": "2026-12-13T16:08:13.000Z"
-  },
-  {
-   "id": "b088efa5e041",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.15.0.dev4",
-   "summary": "Langflow nightly v1.15.0.dev4",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev4",
-   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-13T00:30:52.000Z"
   },
   {
    "id": "cb182b746adc",
@@ -482,16 +512,6 @@
    "date": "2026-12-02T14:40:52.000Z"
   },
   {
-   "id": "0aabea68a20f",
-   "sourceId": "gh-openseo",
-   "sourceName": "OpenSEO",
-   "title": "OpenSEO · v0.1.33",
-   "summary": "Redesigned app and teammates limited to specific projects. What's new Redesigned every page of the app Removed the Ahrefs DR lookup from Backlinks Limit a teammate to specific projects with the new Member role Self-hosted installs need AUT…",
-   "url": "https://github.com/every-app/open-seo/releases/tag/v0.1.33",
-   "image": "https://avatars.githubusercontent.com/u/51297686?s=60&v=4",
-   "date": "2026-12-01T20:44:02.000Z"
-  },
-  {
    "id": "6b7377a578ec",
    "sourceId": "gh-opengenerativeai",
    "sourceName": "Open Generative AI",
@@ -552,16 +572,6 @@
    "date": "2026-11-30T07:21:54.000Z"
   },
   {
-   "id": "62acd5eeafea",
-   "sourceId": "hibp",
-   "sourceName": "Have I Been Pwned",
-   "title": "Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis",
-   "summary": "It&apos;s kinda freaky reading a blog post written about my own emails . It&apos;s so familiar, yet so foreign. But I do think Claude did a very impressive job of the readability and many other people have made comments to that effect. Wha…",
-   "url": "https://www.troyhunt.com/weekly-update-532/",
-   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/maxresdefault--1-.jpg",
-   "date": "2026-11-30T04:14:45.000Z"
-  },
-  {
    "id": "beaca58296bc",
    "sourceId": "gh-opennotebook",
    "sourceName": "Open Notebook",
@@ -620,16 +630,6 @@
    "url": "https://github.com/supabase/supabase/releases/tag/self-hosted%2Fv0.8.5",
    "image": "https://avatars.githubusercontent.com/u/56412611?s=60&v=4",
    "date": "2026-11-23T15:37:58.000Z"
-  },
-  {
-   "id": "2e92de5c4e42",
-   "sourceId": "hibp",
-   "sourceName": "Have I Been Pwned",
-   "title": "Here's Why Data Breach Disclosure is so Hard: Lessons from Hundreds of Emails with Hacked Companies",
-   "summary": "When I asked Claude to write the blog post below, I already knew what was in the messages it would read. Hundreds of emails back and forth with companies that had had data breaches, and some very common patterns. I knew the emails containe…",
-   "url": "https://www.troyhunt.com/heres-why-data-breach-disclosure-is-so-hard-lessons-from-hundreds-of-emails-with-hacked-companies/",
-   "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/11/4----Marked-up-close-up@2x.png",
-   "date": "2026-11-23T07:58:47.000Z"
   },
   {
    "id": "9bf597b9308c",
@@ -935,12 +935,12 @@
  "report": {
   "chatgpt": {
    "feed": "https://openai.com/news/rss.xml",
-   "itens": 1466
-  },
-  "comprecripto": {
-   "aviso": "sem feed"
+   "itens": 1470
   },
   "canva": {
+   "aviso": "sem feed"
+  },
+  "comprecripto": {
    "aviso": "sem feed"
   },
   "receivesms": {
@@ -953,13 +953,13 @@
   "delphi": {
    "aviso": "sem feed"
   },
-  "tec": {
+  "escolavirtual": {
+   "aviso": "sem feed"
+  },
+  "poe": {
    "aviso": "sem feed"
   },
   "123apps": {
-   "aviso": "sem feed"
-  },
-  "escolavirtual": {
    "aviso": "sem feed"
   },
   "neapay": {
@@ -971,7 +971,7 @@
   "gutenberg": {
    "aviso": "sem feed"
   },
-  "poe": {
+  "tec": {
    "aviso": "sem feed"
   },
   "openculture": {
@@ -981,45 +981,45 @@
   "arena": {
    "aviso": "sem feed"
   },
-  "wolframalpha": {
-   "aviso": "sem feed"
-  },
   "justwatch": {
-   "aviso": "sem feed"
-  },
-  "squoosh": {
-   "aviso": "sem feed"
-  },
-  "pdf24": {
    "aviso": "sem feed"
   },
   "wayback": {
    "feed": "https://blog.archive.org/feed/",
    "itens": 10
   },
-  "photopea": {
-   "aviso": "sem feed"
-  },
   "cleanup": {
    "aviso": "sem feed"
   },
+  "wolframalpha": {
+   "aviso": "sem feed"
+  },
+  "squoosh": {
+   "aviso": "sem feed"
+  },
   "shots": {
+   "aviso": "sem feed"
+  },
+  "smartmockups": {
+   "aviso": "sem feed"
+  },
+  "pdf24": {
    "aviso": "sem feed"
   },
   "hibp": {
    "feed": "https://www.troyhunt.com/rss/",
    "itens": 15
   },
-  "smartmockups": {
+  "photopea": {
    "aviso": "sem feed"
   },
   "carbon": {
    "aviso": "sem feed"
   },
-  "removebg": {
+  "earthtimelapse": {
    "aviso": "sem feed"
   },
-  "earthtimelapse": {
+  "removebg": {
    "aviso": "sem feed"
   },
   "photoroom": {
@@ -1048,13 +1048,13 @@
   "cursor": {
    "aviso": "sem feed"
   },
-  "pairdrop": {
+  "rayso": {
    "aviso": "sem feed"
   },
   "registrobr": {
    "aviso": "sem feed"
   },
-  "rayso": {
+  "pairdrop": {
    "aviso": "sem feed"
   },
   "perplexity": {
@@ -1063,19 +1063,19 @@
   "bolt": {
    "aviso": "sem feed"
   },
+  "v0": {
+   "aviso": "sem feed"
+  },
   "huggingface": {
+   "aviso": "sem feed"
+  },
+  "claude": {
    "aviso": "sem feed"
   },
   "unshortenit": {
    "aviso": "sem feed"
   },
   "replit": {
-   "aviso": "sem feed"
-  },
-  "claude": {
-   "aviso": "sem feed"
-  },
-  "v0": {
    "aviso": "sem feed"
   },
   "elevenlabs": {
@@ -1085,6 +1085,9 @@
   "runway": {
    "aviso": "sem feed"
   },
+  "otter": {
+   "aviso": "sem feed"
+  },
   "opusclip": {
    "aviso": "sem feed"
   },
@@ -1092,22 +1095,16 @@
    "feed": "https://suno.com/blog/rss.xml",
    "itens": 50
   },
-  "napkin": {
-   "aviso": "sem feed"
-  },
-  "otter": {
-   "aviso": "sem feed"
-  },
   "gamma": {
+   "aviso": "sem feed"
+  },
+  "napkin": {
    "aviso": "sem feed"
   },
   "jasper": {
    "aviso": "sem feed"
   },
   "notionai": {
-   "aviso": "sem feed"
-  },
-  "kling": {
    "aviso": "sem feed"
   },
   "gh-cobalt": {
@@ -1117,14 +1114,6 @@
    "feed": "https://github.com/mikf/gallery-dl/releases.atom",
    "itens": 10
   },
-  "did": {
-   "feed": "https://www.d-id.com/blog/feed",
-   "itens": 9
-  },
-  "gh-libretranslate": {
-   "feed": "https://github.com/LibreTranslate/LibreTranslate/releases.atom",
-   "itens": 10
-  },
   "gh-vaultwarden": {
    "feed": "https://github.com/dani-garcia/vaultwarden/releases.atom",
    "itens": 10
@@ -1132,49 +1121,48 @@
   "gh-searxng": {
    "aviso": "sem feed"
   },
-  "gh-archivebox": {
-   "feed": "https://github.com/ArchiveBox/ArchiveBox/releases.atom",
-   "itens": 10
-  },
-  "gh-localsend": {
-   "feed": "https://github.com/localsend/localsend/releases.atom",
-   "itens": 10
-  },
-  "gh-changedetection": {
-   "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
-   "itens": 10
-  },
-  "gh-suwayomi": {
-   "feed": "https://github.com/Suwayomi/Suwayomi-Server/releases.atom",
+  "gh-libretranslate": {
+   "feed": "https://github.com/LibreTranslate/LibreTranslate/releases.atom",
    "itens": 10
   },
   "gh-reactiveresume": {
    "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
    "itens": 10
   },
+  "gh-archivebox": {
+   "feed": "https://github.com/ArchiveBox/ArchiveBox/releases.atom",
+   "itens": 10
+  },
+  "gh-suwayomi": {
+   "feed": "https://github.com/Suwayomi/Suwayomi-Server/releases.atom",
+   "itens": 10
+  },
+  "gh-changedetection": {
+   "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
+   "itens": 10
+  },
+  "gh-localsend": {
+   "feed": "https://github.com/localsend/localsend/releases.atom",
+   "itens": 10
+  },
   "gh-langflow": {
    "feed": "https://github.com/langflow-ai/langflow/releases.atom",
+   "itens": 10
+  },
+  "kling": {
+   "aviso": "sem feed"
+  },
+  "gh-openwebui": {
+   "feed": "https://github.com/open-webui/open-webui/releases.atom",
    "itens": 10
   },
   "gh-opengenerativeai": {
    "feed": "https://github.com/Anil-matcha/Open-Generative-AI/releases.atom",
    "itens": 10
   },
-  "gh-openwebui": {
-   "feed": "https://github.com/open-webui/open-webui/releases.atom",
-   "itens": 10
-  },
-  "gh-dify": {
-   "feed": "https://github.com/langgenius/dify/releases.atom",
-   "itens": 10
-  },
   "gh-booktoskill": {
    "feed": "https://github.com/virgiliojr94/book-to-skill/releases.atom",
    "itens": 8
-  },
-  "gh-browseruse": {
-   "feed": "https://github.com/browser-use/browser-use/releases.atom",
-   "itens": 10
   },
   "gh-opennotebook": {
    "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
@@ -1184,9 +1172,20 @@
    "feed": "https://github.com/unclecode/crawl4ai/releases.atom",
    "itens": 10
   },
+  "gh-browseruse": {
+   "feed": "https://github.com/browser-use/browser-use/releases.atom",
+   "itens": 10
+  },
   "gh-maxun": {
    "feed": "https://github.com/getmaxun/maxun/releases.atom",
    "itens": 10
+  },
+  "gh-dify": {
+   "feed": "https://github.com/langgenius/dify/releases.atom",
+   "itens": 10
+  },
+  "gh-claudejobsearch": {
+   "aviso": "sem feed"
   },
   "gh-openseo": {
    "feed": "https://github.com/every-app/open-seo/releases.atom",
@@ -1196,27 +1195,28 @@
    "feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom",
    "itens": 10
   },
-  "gh-omniroute": {
-   "feed": "https://github.com/diegosouzapw/OmniRoute/releases.atom",
-   "itens": 10
+  "gh-noaislop": {
+   "feed": "https://github.com/petergyang/no-ai-slop/releases.atom",
+   "itens": 7
   },
   "gh-supabase": {
    "feed": "https://github.com/supabase/supabase/releases.atom",
    "itens": 10
   },
-  "gh-claudejobsearch": {
-   "aviso": "sem feed"
+  "did": {
+   "feed": "https://www.d-id.com/blog/feed",
+   "itens": 9
   },
-  "gh-noaislop": {
-   "feed": "https://github.com/petergyang/no-ai-slop/releases.atom",
-   "itens": 7
+  "gh-strix": {
+   "feed": "https://github.com/usestrix/strix/releases.atom",
+   "itens": 10
   },
   "gh-openhands": {
    "feed": "https://github.com/OpenHands/OpenHands/releases.atom",
    "itens": 10
   },
-  "gh-strix": {
-   "feed": "https://github.com/usestrix/strix/releases.atom",
+  "gh-omniroute": {
+   "feed": "https://github.com/diegosouzapw/OmniRoute/releases.atom",
    "itens": 10
   },
   "raphael": {
