@@ -1,6 +1,16 @@
 {
- "generatedAt": "2026-12-16T17:18:16.899Z",
+ "generatedAt": "2026-12-17T05:57:30.238Z",
  "items": [
+  {
+   "id": "941421d0ed5a",
+   "sourceId": "elevenlabs",
+   "sourceName": "ElevenLabs",
+   "title": "What’s new in Flows: Create and edit videos on one infinite canvas",
+   "summary": "What's new in Flows December 2026 update.",
+   "url": "https://elevenlabs.io/blog/whats-new-in-flows",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/7mycpvjmpej-what-s-new-in-flows_-landscape.webp",
+   "date": "2026-12-17T12:00:00.000Z"
+  },
   {
    "id": "cec978d14990",
    "sourceId": "gh-omniroute",
@@ -9,36 +19,36 @@
    "summary": "Export estável do catálogo OmniRoute para o Radar. Atualizado automaticamente; NÃO é um release de versão do produto.",
    "url": "https://github.com/cheaper-inference/OmniRoute/releases/tag/radar-export-latest",
    "image": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
-   "date": "2026-12-16T16:33:41.000Z"
+   "date": "2026-12-17T03:24:13.000Z"
   },
   {
-   "id": "bd3f3d42e2e5",
-   "sourceId": "elevenlabs",
-   "sourceName": "ElevenLabs",
-   "title": "How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games",
-   "summary": "See how xQc used the ElevenLabs MCP to add a narrator, sound effects, and music to his games, plus prompts to try in your own projects.",
-   "url": "https://elevenlabs.io/blog/xqc-elevenlabs-mcp",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/5c780a7pweq-xQc-MCP-cover-v2-16x9.webp",
-   "date": "2026-12-16T12:00:00.000Z"
+   "id": "2ca1f3b71ece",
+   "sourceId": "gh-langflow",
+   "sourceName": "Langflow",
+   "title": "Langflow · v1.15.0.dev8",
+   "summary": "Langflow nightly v1.15.0.dev8",
+   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev8",
+   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
+   "date": "2026-12-17T00:21:16.000Z"
   },
   {
-   "id": "493ba42dc163",
+   "id": "92df34e00b24",
    "sourceId": "elevenlabs",
    "sourceName": "ElevenLabs",
-   "title": "How to get started with the ElevenLabs MCP",
-   "summary": "Connect the ElevenLabs MCP to Claude, ChatGPT, or Codex with one sign-in, then create voiceovers, sound effects, music, and dubs from chat.",
-   "url": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tk5xqp3i5qj-MCP-guide-cover-v2-16x9.webp",
-   "date": "2026-12-16T12:00:00.000Z"
+   "title": "Introducing ElevenAPI Wrapped",
+   "summary": "See what your products said, heard and did with ElevenLabs in 2026, and where you rank among active ElevenAPI workspaces.",
+   "url": "https://elevenlabs.io/blog/elevenapi-wrapped",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/h75otdpps64-ElevenAPI-Wrapped---Blog-and-link-preview-1200x630.webp",
+   "date": "2026-12-16T17:00:00.000Z"
   },
   {
-   "id": "0ced037fccf7",
+   "id": "7a386841ab5d",
    "sourceId": "elevenlabs",
    "sourceName": "ElevenLabs",
-   "title": "Introducing Voice Design v4",
-   "summary": "Voice Design v4 produces more natural results and captures regional accents with greater nuance, from accents to sublte nuances like a lisp.",
-   "url": "https://elevenlabs.io/blog/voice-design-v4",
-   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qzppggh28s8-voice-design_-landscape.webp",
+   "title": "After-hours answering guide: How to provide 24/7 customer support",
+   "summary": "Read the ElevenLabs after-hours answering guide to see how to take calls when your team is offline. Learn how AI receptionists keep customers covered 24/7",
+   "url": "https://elevenlabs.io/blog/after-hours-answering-guide",
+   "image": "https://elevenlabs.io/cover.png",
    "date": "2026-12-16T12:00:00.000Z"
   },
   {
@@ -180,16 +190,6 @@
    "url": "https://www.troyhunt.com/weekly-update-534/",
    "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/2026/12/maxresdefault--1--1.jpg",
    "date": "2026-12-15T13:15:56.000Z"
-  },
-  {
-   "id": "18b650fa8d7c",
-   "sourceId": "gh-langflow",
-   "sourceName": "Langflow",
-   "title": "Langflow · v1.15.0.dev6",
-   "summary": "Langflow nightly v1.15.0.dev6",
-   "url": "https://github.com/langflow-ai/langflow/releases/tag/v1.15.0.dev6",
-   "image": "https://avatars.githubusercontent.com/u/70824914?s=60&v=4",
-   "date": "2026-12-15T00:28:28.000Z"
   },
   {
    "id": "97eae759f38c",
@@ -937,10 +937,10 @@
    "feed": "https://openai.com/news/rss.xml",
    "itens": 1472
   },
-  "canva": {
+  "comprecripto": {
    "aviso": "sem feed"
   },
-  "comprecripto": {
+  "canva": {
    "aviso": "sem feed"
   },
   "receivesms": {
@@ -950,13 +950,13 @@
    "feed": "https://temp-mail.org/blog/feed",
    "itens": 15
   },
+  "delphi": {
+   "aviso": "sem feed"
+  },
   "tec": {
    "aviso": "sem feed"
   },
   "123apps": {
-   "aviso": "sem feed"
-  },
-  "delphi": {
    "aviso": "sem feed"
   },
   "neapay": {
@@ -968,30 +968,33 @@
   "alternativeto": {
    "aviso": "sem feed"
   },
-  "arena": {
+  "gutenberg": {
    "aviso": "sem feed"
   },
-  "gutenberg": {
+  "arena": {
    "aviso": "sem feed"
   },
   "openculture": {
    "feed": "https://www.openculture.com/feed",
    "itens": 15
   },
+  "poe": {
+   "aviso": "sem feed"
+  },
   "justwatch": {
+   "aviso": "sem feed"
+  },
+  "squoosh": {
    "aviso": "sem feed"
   },
   "wayback": {
    "feed": "https://blog.archive.org/feed/",
    "itens": 10
   },
-  "poe": {
-   "aviso": "sem feed"
-  },
   "wolframalpha": {
    "aviso": "sem feed"
   },
-  "squoosh": {
+  "pdf24": {
    "aviso": "sem feed"
   },
   "photopea": {
@@ -1000,36 +1003,36 @@
   "cleanup": {
    "aviso": "sem feed"
   },
-  "smartmockups": {
-   "aviso": "sem feed"
-  },
-  "pdf24": {
+  "carbon": {
    "aviso": "sem feed"
   },
   "hibp": {
    "feed": "https://www.troyhunt.com/rss/",
    "itens": 15
   },
-  "carbon": {
+  "smartmockups": {
    "aviso": "sem feed"
   },
   "shots": {
    "aviso": "sem feed"
   },
-  "removebg": {
-   "aviso": "sem feed"
-  },
   "earthtimelapse": {
-   "aviso": "sem feed"
-  },
-  "unscreen": {
    "aviso": "sem feed"
   },
   "photoroom": {
    "feed": "https://www.photoroom.com/feed/inside-photoroom",
    "itens": 113
   },
+  "removebg": {
+   "aviso": "sem feed"
+  },
+  "unscreen": {
+   "aviso": "sem feed"
+  },
   "clipdrop": {
+   "aviso": "sem feed"
+  },
+  "magnific": {
    "aviso": "sem feed"
   },
   "speedtest": {
@@ -1038,15 +1041,12 @@
   "krea": {
    "aviso": "sem feed"
   },
-  "magnific": {
-   "aviso": "sem feed"
-  },
-  "cursor": {
-   "aviso": "sem feed"
-  },
   "uizard": {
    "feed": "https://uizard.io/blog/feed",
    "itens": 15
+  },
+  "cursor": {
+   "aviso": "sem feed"
   },
   "rayso": {
    "aviso": "sem feed"
@@ -1069,16 +1069,13 @@
   "replit": {
    "aviso": "sem feed"
   },
-  "bolt": {
-   "aviso": "sem feed"
-  },
   "v0": {
    "aviso": "sem feed"
   },
   "unshortenit": {
    "aviso": "sem feed"
   },
-  "opusclip": {
+  "bolt": {
    "aviso": "sem feed"
   },
   "runway": {
@@ -1087,6 +1084,9 @@
   "elevenlabs": {
    "feed": "https://elevenlabs.io/blog/rss.xml",
    "itens": 50
+  },
+  "opusclip": {
+   "aviso": "sem feed"
   },
   "otter": {
    "aviso": "sem feed"
@@ -1101,32 +1101,32 @@
   "napkin": {
    "aviso": "sem feed"
   },
+  "jasper": {
+   "aviso": "sem feed"
+  },
   "gh-cobalt": {
    "aviso": "sem feed"
   },
-  "jasper": {
+  "notionai": {
+   "aviso": "sem feed"
+  },
+  "gh-searxng": {
    "aviso": "sem feed"
   },
   "gh-gallerydl": {
    "feed": "https://github.com/mikf/gallery-dl/releases.atom",
    "itens": 10
   },
-  "gh-searxng": {
-   "aviso": "sem feed"
+  "gh-reactiveresume": {
+   "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
+   "itens": 10
   },
   "gh-libretranslate": {
    "feed": "https://github.com/LibreTranslate/LibreTranslate/releases.atom",
    "itens": 10
   },
-  "notionai": {
-   "aviso": "sem feed"
-  },
   "gh-vaultwarden": {
    "feed": "https://github.com/dani-garcia/vaultwarden/releases.atom",
-   "itens": 10
-  },
-  "gh-reactiveresume": {
-   "feed": "https://github.com/AmruthPillai/Reactive-Resume/releases.atom",
    "itens": 10
   },
   "gh-archivebox": {
@@ -1137,12 +1137,12 @@
    "feed": "https://github.com/localsend/localsend/releases.atom",
    "itens": 10
   },
-  "gh-changedetection": {
-   "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
-   "itens": 10
-  },
   "gh-suwayomi": {
    "feed": "https://github.com/Suwayomi/Suwayomi-Server/releases.atom",
+   "itens": 10
+  },
+  "gh-changedetection": {
+   "feed": "https://github.com/dgtlmoon/changedetection.io/releases.atom",
    "itens": 10
   },
   "gh-langflow": {
@@ -1157,16 +1157,12 @@
    "feed": "https://github.com/open-webui/open-webui/releases.atom",
    "itens": 10
   },
-  "kling": {
-   "aviso": "sem feed"
-  },
   "gh-booktoskill": {
    "feed": "https://github.com/virgiliojr94/book-to-skill/releases.atom",
    "itens": 8
   },
-  "gh-dify": {
-   "feed": "https://github.com/langgenius/dify/releases.atom",
-   "itens": 10
+  "kling": {
+   "aviso": "sem feed"
   },
   "gh-browseruse": {
    "feed": "https://github.com/browser-use/browser-use/releases.atom",
@@ -1176,9 +1172,17 @@
    "feed": "https://github.com/lfnovo/open-notebook/releases.atom",
    "itens": 10
   },
+  "gh-dify": {
+   "feed": "https://github.com/langgenius/dify/releases.atom",
+   "itens": 10
+  },
   "gh-crawl4ai": {
    "feed": "https://github.com/unclecode/crawl4ai/releases.atom",
    "itens": 10
+  },
+  "did": {
+   "feed": "https://www.d-id.com/blog/feed",
+   "itens": 9
   },
   "gh-claudejobsearch": {
    "aviso": "sem feed"
@@ -1187,20 +1191,20 @@
    "feed": "https://github.com/getmaxun/maxun/releases.atom",
    "itens": 10
   },
-  "gh-stirlingpdf": {
-   "feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom",
-   "itens": 10
-  },
   "gh-openseo": {
    "feed": "https://github.com/every-app/open-seo/releases.atom",
+   "itens": 10
+  },
+  "gh-supabase": {
+   "feed": "https://github.com/supabase/supabase/releases.atom",
    "itens": 10
   },
   "gh-noaislop": {
    "feed": "https://github.com/petergyang/no-ai-slop/releases.atom",
    "itens": 7
   },
-  "gh-supabase": {
-   "feed": "https://github.com/supabase/supabase/releases.atom",
+  "gh-stirlingpdf": {
+   "feed": "https://github.com/Stirling-Tools/Stirling-PDF/releases.atom",
    "itens": 10
   },
   "gh-omniroute": {
@@ -1210,10 +1214,6 @@
   "gh-openhands": {
    "feed": "https://github.com/OpenHands/OpenHands/releases.atom",
    "itens": 10
-  },
-  "did": {
-   "feed": "https://www.d-id.com/blog/feed",
-   "itens": 9
   },
   "gh-strix": {
    "feed": "https://github.com/usestrix/strix/releases.atom",
